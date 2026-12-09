@@ -4,7 +4,6 @@
 	background-color: #ededed;
 	color: #121212;
 	font-family: "montserrat";
-	padding: 0 15% 0 15%;
 	scroll-behavior: smooth;
 }
 
@@ -18,6 +17,19 @@
 	src: url("@/assets/fonts/MontserratAlternates-Bold.ttf") format("truetype");
 }
 
-.btn {
+@utility btn {
 	background: linear-gradient(100deg, #d47a2a, #d4a835);
+}
+
+@utility heading {
+	font-size: 32px;
+	font-weight: 900;
+	color: #a85209;
+	background-image: linear-gradient(
+		1deg,
+		var(--gold-start, #d4a835),
+		var(--gold-end, #d47a2a)
+	);
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
 }
