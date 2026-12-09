@@ -3,22 +3,9 @@
 :root {
 	background-color: #ededed;
 	color: #121212;
-}
-
-body {
-	margin: 0;
-}
-
-#root {
-	width: 1126px;
-	max-width: 100%;
-	margin: 0 auto;
-	text-align: center;
-	border-inline: 1px solid var(--border);
-	min-height: 100svh;
-	display: flex;
-	flex-direction: column;
-	box-sizing: border-box;
+	font-family: "montserrat";
+	padding: 0 15% 0 15%;
+	scroll-behavior: smooth;
 }
 
 @font-face {
@@ -29,4 +16,8 @@ body {
 @font-face {
 	font-family: "montserratalter";
 	src: url("@/assets/fonts/MontserratAlternates-Bold.ttf") format("truetype");
+}
+
+.btn {
+	background: linear-gradient(100deg, #d47a2a, #d4a835);
 }
