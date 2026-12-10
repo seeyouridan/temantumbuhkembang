@@ -1,6 +1,8 @@
 import Navbar from "@/component/layout/Navbar";
+
 import HeroLanding from "@/component/layout/hero/HeroLanding";
 import BackgroundImage from "@/assets/images/stock-img/img1.jpg";
+import SectionLanding from "@/component/layout/section/SectionLanding";
 
 function Home() {
 	return (
@@ -21,12 +23,9 @@ function Home() {
 					</div>
 				</section>
 
-				<section className="min-h-svh flex items-center bg-blue-500">
-					<div className="py-20 px-[15%]">
-						Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quia
-						obcaecati reprehenderit deleniti accusamus facere mollitia saepe
-						iure suscipit esse sint pariatur illum, eaque ipsum placeat dolorem
-						commodi similique exercitationem dolores.
+				<section className="min-h-svh flex bg-[#121212]">
+					<div className="-translate-y-20 px-[8%]">
+						<SectionLanding />
 					</div>
 				</section>
 			</main>

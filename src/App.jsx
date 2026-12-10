@@ -21,7 +21,7 @@ function App() {
 
 				{/* project view */}
 				<Route path="tentang-kami" element={<Tentang />} />
-				<Route path="komunitas-kami" element={<Komunitas />} />
+				<Route path="inisiatif-kami" element={<Komunitas />} />
 				<Route path="galeri-foto" element={<Galeri />} />
 
 				{/* 404 */}
