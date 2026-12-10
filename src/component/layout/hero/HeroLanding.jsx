@@ -12,7 +12,7 @@ function HeroLanding() {
 					Sebuah ruang untuk mempertemukan individu, membangun koneksi, berbagi
 					pengetahuan, dan bertumbuh bersama melalui berbagai kegiatan komunitas
 				</p>
-				<a className="text-[#ededed]/60">
+				<a href="/#section-landing" className="text-[#ededed]/60">
 					Jelajah untuk mengenal kami{" "}
 					<i className="fa-solid fa-arrow-down-long"></i>
 				</a>
