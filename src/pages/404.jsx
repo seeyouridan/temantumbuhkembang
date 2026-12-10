@@ -25,7 +25,7 @@ function NotFound() {
 							</p>
 						</div>
 
-						<Link to="/" className="btn hover:text-shadow-md">
+						<Link to="/" className="hover:text-shadow-md">
 							<i class="fa-solid fa-angles-left"></i>
 							<span>Kembali</span>
 						</Link>
