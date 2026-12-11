@@ -21,6 +21,7 @@
 @utility btn {
 	background: linear-gradient(100deg, #d47a2a, #d4a835);
 	border: 0;
+	box-shadow: none;
 
 	&:hover {
 		background: linear-gradient(100deg, #b96520, #bd9225);
