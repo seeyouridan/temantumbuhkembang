@@ -5,6 +5,7 @@ import BackgroundImage from "@/assets/images/stock-img/img1.jpg";
 import SectionLanding from "@/component/layout/section/AboutLanding";
 import CommunityLanding from "@/component/layout/section/CommunityLanding";
 import GalleryLanding from "@/component/layout/section/GalleryLanding";
+import FaqLanding from "@/component/layout/section/FaqLanding";
 
 function Home() {
 	return (
@@ -35,6 +36,7 @@ function Home() {
 					<div className="w-full px-[15%]">
 						<CommunityLanding />
 						<GalleryLanding />
+						<FaqLanding />
 					</div>
 				</section>
 			</main>
