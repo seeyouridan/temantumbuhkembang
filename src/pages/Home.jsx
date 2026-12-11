@@ -4,6 +4,7 @@ import HeroLanding from "@/component/layout/hero/HeroLanding";
 import BackgroundImage from "@/assets/images/stock-img/img1.jpg";
 import SectionLanding from "@/component/layout/section/AboutLanding";
 import CommunityLanding from "@/component/layout/section/CommunityLanding";
+import GalleryLanding from "@/component/layout/section/GalleryLanding";
 
 function Home() {
 	return (
@@ -33,6 +34,7 @@ function Home() {
 				<section className="min-h-svh flex items-center">
 					<div className="w-full px-[15%]">
 						<CommunityLanding />
+						<GalleryLanding />
 					</div>
 				</section>
 			</main>
