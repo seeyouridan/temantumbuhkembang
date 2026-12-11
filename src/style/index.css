@@ -33,3 +33,15 @@
 	background-clip: text;
 	-webkit-text-fill-color: transparent;
 }
+
+@utility gradient-divider {
+	border: 0;
+	height: 3px;
+	width: 150px;
+	margin-inline: auto;
+	background: linear-gradient(
+		90deg,
+		var(--gold-start, #d4a835),
+		var(--gold-end, #d47a2a)
+	);
+}
