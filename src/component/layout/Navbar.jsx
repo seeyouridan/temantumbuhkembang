@@ -23,7 +23,7 @@ function Navbar() {
 						<img src="/logo-1.png" className="h-12 rounded-full" alt="icon" />
 					</Link>
 
-					<span className="font-bold text-[#ededed] md:hidden hidden">
+					<span className="font-bold text-[#ededed] md:flex hidden">
 						Teman <br /> Tumbuh Kembang
 					</span>
 				</div>
