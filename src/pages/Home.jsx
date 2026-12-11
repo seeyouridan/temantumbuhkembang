@@ -3,6 +3,7 @@ import Navbar from "@/component/layout/Navbar";
 import HeroLanding from "@/component/layout/hero/HeroLanding";
 import BackgroundImage from "@/assets/images/stock-img/img1.jpg";
 import SectionLanding from "@/component/layout/section/AboutLanding";
+import CommunityLanding from "@/component/layout/section/CommunityLanding";
 
 function Home() {
 	return (
@@ -31,28 +32,7 @@ function Home() {
 
 				<section className="min-h-svh flex items-center">
 					<div className="w-full px-[15%]">
-						{/* <div className="py-20">
-							<div className="flex gap-16 justify-center item">
-								<div className="card p-4 h-92 max-w-72 bg-red-400">
-									<h1>ini judul</h1>
-									<p>
-										Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab
-										illum, esse ut dolore quibusdam reprehenderit iusto, in
-										doloremque aliquam dolores officia consectetur, deserunt
-										nesciunt eos laboriosam saepe? Ipsum, eius. Ut.
-									</p>
-								</div>
-								<div className="card p-4 h-92 max-w-72 bg-red-400">
-									<h1>ini judul</h1>
-									<p>
-										Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab
-										illum, esse ut dolore quibusdam reprehenderit iusto, in
-										doloremque aliquam dolores officia consectetur, deserunt
-										nesciunt eos laboriosam saepe? Ipsum, eius. Ut.
-									</p>
-								</div>
-							</div>
-						</div> */}
+						<CommunityLanding />
 					</div>
 				</section>
 			</main>
