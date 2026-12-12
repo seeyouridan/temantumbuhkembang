@@ -1,14 +1,27 @@
-import TechText from "@/component/ui/TechText";
-
-function HeroLanding() {
+function HeroAbout() {
 	return (
-		<section className="flex min-h-svh bg-[#121212] w-full items-center justify-center px-[8%]">
-			<TechText
-				text="TEMAN TUMBUH KEMBANG"
-				className="h-[clamp(200px,40vw,240px)]"
-			/>
-		</section>
+		<>
+			<div className="max-w-2xl flex flex-col gap-4">
+				<span className="text-[#ededed]/60">
+					KENALI KAMI / TEMAN TUMBUH KEMBANG
+				</span>
+				<h1 className="heading">
+					Setiap Pertumbuhan Dimulai Dengan Sebuah Koneksi.
+				</h1>
+				<p className="text-[#ededed] text-[20px]">
+					Sebuah komunitas yang menghadirkan ruang untuk saling terhubung,
+					belajar, berbagi, dan bertumbuh bersama melalui berbagai kegiatan yang
+					bermakna.
+				</p>
+			</div>
+
+			<div className="w-full pt-8 text-end">
+				<a href="/#section-about" className="text-[#ededed]/60 btn rounded-3xl">
+					Temukan Kisah Kami <i className="fa-solid fa-arrow-down-long"></i>
+				</a>
+			</div>
+		</>
 	);
 }
 
-export default HeroLanding;
+export default HeroAbout;
