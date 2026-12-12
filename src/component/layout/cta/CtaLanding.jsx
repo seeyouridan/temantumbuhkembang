@@ -3,7 +3,7 @@ import Modal from "@/component/ui/Modal";
 function CtaLanding() {
 	return (
 		<>
-			<div className="pt-20 flex flex-col gap-8">
+			<div className="flex flex-col gap-8 translate-y-20">
 				<div className="text-center flex flex-col gap-4 bg-[#f8f4e9] border border-[#121212] rounded-3xl py-8 px-8">
 					<span className="text-[#121212]/60">MARI TERHUBUNG</span>
 					<h1 className="heading">Bertumbuh Lebih Bermakna Bersama</h1>

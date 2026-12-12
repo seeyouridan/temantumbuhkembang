@@ -7,6 +7,7 @@ import CommunityLanding from "@/component/layout/section/CommunityLanding";
 import GalleryLanding from "@/component/layout/section/GalleryLanding";
 import FaqLanding from "@/component/layout/section/FaqLanding";
 import CtaLanding from "@/component/layout/cta/CtaLanding";
+import Footer from "@/component/layout/Footer";
 
 function Home() {
 	return (
@@ -41,6 +42,10 @@ function Home() {
 						<CtaLanding />
 					</div>
 				</section>
+
+				<div className="w-full">
+					<Footer />
+				</div>
 			</main>
 		</>
 	);
