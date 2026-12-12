@@ -1,13 +1,11 @@
-import Navbar from "../../component/layout/Navbar";
+import Navbar from "@/component/layout/Navbar";
+import HeroLanding from "@/component/layout/hero/HeroAbout";
 
 function About() {
 	return (
 		<>
 			<Navbar />
-			Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde animi eius
-			nesciunt? Adipisci quas, illo numquam accusamus vitae ipsum quidem
-			architecto voluptatum fugiat culpa, dolore explicabo voluptates impedit
-			dolores deserunt!
+			<HeroLanding />
 		</>
 	);
 }
