@@ -33,7 +33,7 @@ function CardCommunity() {
 									<img
 										src={card.img}
 										alt={card.header}
-										className="h-20 rounded-full border border-[#d57c2b]"
+										className="h-20 rounded-full border border-[#121212]"
 									/>
 									<p className="text-right flex items-center justify-end mr-5">
 										0{index + 1}
