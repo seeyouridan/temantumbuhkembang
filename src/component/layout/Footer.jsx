@@ -1,8 +1,14 @@
+import CtaLanding from "@/component/layout/cta/CtaLanding";
+
 import Logo from "@/assets/images/logo/logo-temantumbuhkembang.png";
 
 function Footer() {
 	return (
 		<>
+			<div className="px-[15%] w-full">
+				<CtaLanding />
+			</div>
+
 			<footer className="footer sm:footer-horizontal bg-[#121212] text-[#ededed] p-10 pt-40 px-[15%]">
 				<aside>
 					<div className="flex flex-row gap-4 items-center">
