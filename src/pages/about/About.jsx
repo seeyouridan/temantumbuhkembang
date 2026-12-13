@@ -5,6 +5,7 @@ import StoryAbout from "@/component/layout/section/StoryAbout";
 import Footer from "@/component/layout/Footer";
 
 import BackgroundImage from "@/assets/images/stock-img/img2.jpg";
+import StoryTimeline from "@/component/layout/section/StoryTimeline";
 
 function About() {
 	return (
@@ -35,6 +36,8 @@ function About() {
 						<StoryAbout />
 					</div>
 				</section>
+
+				<StoryTimeline />
 
 				<div className="w-full">
 					<Footer />
