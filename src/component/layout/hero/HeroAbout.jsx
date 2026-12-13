@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function HeroAbout() {
 	return (
 		<>
@@ -16,9 +18,9 @@ function HeroAbout() {
 			</div>
 
 			<div className="w-full pt-8 text-end">
-				<a href="/#section-about" className="text-[#ededed]/60 btn rounded-3xl">
+				<Link to="#our-story" className="text-[#ededed]/60 btn rounded-3xl">
 					Temukan Kisah Kami <i className="fa-solid fa-arrow-down-long"></i>
-				</a>
+				</Link>
 			</div>
 		</>
 	);

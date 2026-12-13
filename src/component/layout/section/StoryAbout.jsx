@@ -5,11 +5,11 @@ import img3 from "@/assets/images/documentation/kutu-kertas/doc2.jpeg";
 function StoryAbout() {
 	return (
 		<>
-			<div class="flex flex-row gap-10 h-62.5 translate-y-[-50%] justify-center">
-				<div class="basis-173.5 border-[3px] border-[#121212] h-full">
+			<div id="our-story" className="flex flex-row gap-10 h-62.5 translate-y-[-50%] justify-center">
+				<div className="basis-173.5 border-[3px] border-[#121212] h-full">
 					<img src={img1} alt="grow" className="h-full w-full object-[10%_40%] object-cover" />
 				</div>
-				<div class="basis-62.5 border-[5px] border-[#121212] h-full bg-[#f8f4e9] p-4">
+				<div className="basis-62.5 border-[5px] border-[#121212] h-full bg-[#f8f4e9] p-4">
 					<div className="text-left flex flex-col">
 						<span className="text-[#121212]/60">DIDIRIKAN</span>
 						<h1 className="heading text-[60px]">2021</h1>
@@ -20,7 +20,7 @@ function StoryAbout() {
 				</div>
 			</div>
 
-			<div id="our-story" className="grid grid-flow-col grid-rows-2 gap-24">
+			<div className="grid grid-flow-col grid-rows-2 gap-24">
 				<div className="row-span-2">
 					<div className="text-left flex flex-col gap-4">
 						<span className="text-[#121212]/60">KISAH KAMI</span>
