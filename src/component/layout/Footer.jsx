@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import CtaLanding from "@/component/layout/cta/CtaLanding";
 
 import Logo from "@/assets/images/logo/logo-temantumbuhkembang.png";
@@ -26,16 +28,28 @@ function Footer() {
 				</aside>
 
 				<nav>
-					<h6 className="footer-title">Link</h6>
-					<a className="link link-hover">Beranda</a>
-					<a className="link link-hover">Tentang</a>
-					<a className="link link-hover">Komunitas</a>
-					<a className="link link-hover">Galeri</a>
+					<h6 className="footer-title">Navigasi</h6>
+					<Link to="/" className="link link-hover">
+						Beranda
+					</Link>
+					<Link to="/tentang-kami" className="link link-hover">
+						Tentang
+					</Link>
+					<Link to="/inisiatif-kami" className="link link-hover">
+						Komunitas
+					</Link>
+					<Link to="/galeri-foto" className="link link-hover">
+						Galeri
+					</Link>
 				</nav>
 				<nav>
 					<h6 className="footer-title">Inisiatif</h6>
-					<a className="link link-hover">Ruang Tenang</a>
-					<a className="link link-hover">Kutu Kertas</a>
+					<Link to="/" className="link link-hover">
+						Ruang Tenang
+					</Link>
+					<Link to="/" className="link link-hover">
+						Kutu Kertas
+					</Link>
 				</nav>
 				<nav>
 					<h6 className="footer-title">Temui Kami</h6>
