@@ -1,6 +1,8 @@
 import Navbar from "@/component/layout/Navbar";
 import HeroAboutIntro from "@/component/layout/hero/HeroAboutIntro";
 import HeroAbout from "@/component/layout/hero/HeroAbout";
+import StoryAbout from "@/component/layout/section/StoryAbout";
+import Footer from "@/component/layout/Footer";
 
 import BackgroundImage from "@/assets/images/stock-img/img2.jpg";
 
@@ -27,6 +29,16 @@ function About() {
 						<HeroAbout />
 					</div>
 				</section>
+
+				<section className="min-h-svh flex items-center">
+					<div className="w-full px-[15%]">
+						<StoryAbout />
+					</div>
+				</section>
+
+				<div className="w-full">
+					<Footer />
+				</div>
 			</main>
 		</>
 	);
