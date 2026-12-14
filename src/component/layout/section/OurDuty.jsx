@@ -5,7 +5,7 @@ function OurDuty() {
 		<>
 			<div
 				id="section-landing"
-				className="px-[9%] pt-20 pb-55 bg-[#f8f4e9] rounded-3xl border border-[#121212]"
+				className="px-[9%] pt-20 mt-20 pb-55 bg-[#f8f4e9] rounded-3xl border border-[#121212]"
 			>
 				<div className="text-center flex flex-col gap-4">
 					<span className="text-[#121212]/60">YANG KAMI LAKUKAN</span>
