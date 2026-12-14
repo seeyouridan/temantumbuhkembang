@@ -1,8 +1,7 @@
-import { useEffect, useRef } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useRef } from "react";
 
-gsap.registerPlugin(ScrollTrigger);
+import useHorizontalTimeline from "@/hooks/useHorizontalTimeline";
+import TimelineItem from "@/component/ui/Timeline";
 
 const timelineData = [
 	{
@@ -46,62 +45,13 @@ function StoryTimeline() {
 	const sectionRef = useRef(null);
 	const trackRef = useRef(null);
 
-	useEffect(() => {
-		const section = sectionRef.current;
-		const track = trackRef.current;
-
-		if (!section || !track) return;
-
-		const ctx = gsap.context(() => {
-			const getScrollAmount = () =>
-				Math.max(0, track.scrollWidth - window.innerWidth);
-
-			const isMobile = () => window.innerWidth < 768;
-
-			const horizontalTween = gsap.timeline({
-				scrollTrigger: {
-					trigger: section,
-					start: "top top",
-					end: () => `+=${getScrollAmount() + window.innerHeight * 1.4}`,
-					pin: true,
-					scrub: 1,
-					invalidateOnRefresh: true,
-				},
-			});
-
-			// Jeda sebelum horizontal scroll
-			horizontalTween.to(
-				{},
-				{
-					duration: 0.6,
-				},
-			);
-
-			// Horizontal scroll
-			horizontalTween.to(track, {
-				x: () => -getScrollAmount(),
-				ease: "none",
-				duration: 1,
-			});
-
-			// Jeda setelah mencapai tahun terakhir
-			horizontalTween.to(
-				{},
-				{
-					duration: 0.5,
-				},
-			);
-		}, section);
-
-		return () => ctx.revert();
-	}, []);
+	useHorizontalTimeline(sectionRef, trackRef);
 
 	return (
 		<section
 			ref={sectionRef}
 			className="flex min-h-svh flex-col justify-center overflow-hidden py-12 sm:py-20"
 		>
-			{/* Heading */}
 			<div className="mb-10 px-6 sm:mb-12 sm:px-10 lg:px-[15%]">
 				<div className="flex flex-col gap-4 text-left">
 					<span className="text-[#121212]/60">PERJALANAN KAMI</span>
@@ -110,7 +60,6 @@ function StoryTimeline() {
 				</div>
 			</div>
 
-			{/* Timeline */}
 			<div className="relative">
 				<div className="absolute left-0 right-0 top-2 h-0.5 bg-[#121212]" />
 
@@ -119,28 +68,7 @@ function StoryTimeline() {
 					className="flex w-max gap-10 px-6 sm:gap-16 sm:px-10 lg:gap-16 lg:px-[8%]"
 				>
 					{timelineData.map((item) => (
-						<article
-							key={item.year}
-							className="relative w-[85vw] min-w-70 max-w-95 pt-8 lg:w-[min(30vw,380px)]"
-						>
-							<span className="absolute left-0 top-0 z-10 h-5 w-5 rounded-full border-2 border-[#121212] bg-[#ededed]" />
-
-							<h2 className="mb-2 text-5xl font-bold text-[#121212]">
-								{item.year}
-							</h2>
-
-							<span className="mb-3 block text-sm text-[#121212]/60">
-								· {item.subtitle} ·
-							</span>
-
-							<h3 className="mb-2 text-base font-semibold leading-snug text-[#121212]">
-								{item.title}
-							</h3>
-
-							<p className="text-sm leading-relaxed text-[#121212]">
-								{item.description}
-							</p>
-						</article>
+						<TimelineItem key={item.year} item={item} />
 					))}
 				</div>
 			</div>
