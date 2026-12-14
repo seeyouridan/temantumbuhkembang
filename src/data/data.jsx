@@ -101,3 +101,22 @@ export const photos = [
 	{ src: "src/assets/images/documentation/kutu-kertas/doc6.jpeg" },
 	{ src: "src/assets/images/documentation/kutu-kertas/doc9.jpeg" },
 ];
+
+export const founders = [
+	{
+		role: "Founder",
+		name: "Andri Afrianto",
+		quote: "Tumbuh itu lebih ringan kalau dijalani bersama.",
+		handle: "@sir_andry",
+		instagram: "https://www.instagram.com/sir_andry",
+		image: "src/assets/images/profile-1.jpg",
+	},
+	{
+		role: "Co-Founder",
+		name: "Sri Rahayu Purnamasari",
+		quote: "Ruang kecil yang aman bisa menjadi awal hal besar.",
+		handle: "@yayu_purnamasari_nw",
+		instagram: "https://www.instagram.com/yayu_purnamasari_nw/",
+		image: "src/assets/images/profile-2.jpeg",
+	},
+];

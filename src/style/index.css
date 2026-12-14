@@ -53,3 +53,13 @@
 		var(--gold-end, #d47a2a)
 	);
 }
+
+@theme {
+  --animate-ttkspin: ttkspin 40s linear infinite;
+}
+
+@keyframes ttkspin {
+  to {
+    transform: rotate(360deg);
+  }
+}

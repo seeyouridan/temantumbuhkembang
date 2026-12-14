@@ -3,9 +3,10 @@ import HeroAboutIntro from "@/component/layout/hero/HeroAboutIntro";
 import HeroAbout from "@/component/layout/hero/HeroAbout";
 import StoryAbout from "@/component/layout/section/StoryAbout";
 import Footer from "@/component/layout/Footer";
+import StoryTimeline from "@/component/layout/section/StoryTimeline";
+import FounderAbout from "@/component/layout/section/FounderAbout";
 
 import BackgroundImage from "@/assets/images/stock-img/img2.jpg";
-import StoryTimeline from "@/component/layout/section/StoryTimeline";
 
 function About() {
 	return (
@@ -38,6 +39,12 @@ function About() {
 				</section>
 
 				<StoryTimeline />
+
+				<section className="min-h-svh flex items-center" id="pendiri">
+					<div className="w-full px-[15%]">
+						<FounderAbout />
+					</div>
+				</section>
 
 				<div className="w-full">
 					<Footer />
