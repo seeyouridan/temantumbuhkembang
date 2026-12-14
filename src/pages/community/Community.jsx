@@ -2,6 +2,7 @@ import BackgroundImage from "@/assets/images/stock-img/img7.jpg";
 
 import Navbar from "@/component/layout/Navbar";
 import HeroCommunity from "@/component/layout/hero/HeroCommunity";
+import Footer from "@/component/layout/Footer";
 
 function Community() {
 	return (
@@ -21,6 +22,10 @@ function Community() {
 						<HeroCommunity />
 					</div>
 				</section>
+
+				<div className="w-full">
+					<Footer />
+				</div>
 			</main>
 		</>
 	);
