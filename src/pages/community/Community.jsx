@@ -2,6 +2,7 @@ import BackgroundImage from "@/assets/images/stock-img/img7.jpg";
 
 import Navbar from "@/component/layout/Navbar";
 import HeroCommunity from "@/component/layout/hero/HeroCommunity";
+import CommunitySection from "@/component/layout/section/CommunitySection";
 import Footer from "@/component/layout/Footer";
 
 function Community() {
@@ -20,6 +21,12 @@ function Community() {
 
 					<div className="relative z-10 w-full px-[15%]">
 						<HeroCommunity />
+					</div>
+				</section>
+
+				<section className="flex items-center">
+					<div className="w-full">
+						<CommunitySection />
 					</div>
 				</section>
 
