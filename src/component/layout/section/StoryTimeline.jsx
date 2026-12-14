@@ -1,45 +1,8 @@
 import { useRef } from "react";
+import { timelineData } from "@/data/data";
 
 import useHorizontalTimeline from "@/hooks/useHorizontalTimeline";
 import TimelineItem from "@/component/ui/Timeline";
-
-const timelineData = [
-	{
-		year: "2021",
-		subtitle: "Awal Mula",
-		title: "BERAWAL DARI SEBUAH PERTEMANAN",
-		description:
-			"Semuanya bermula dari sebuah ide sederhana untuk berbagi manfaat melalui pendidikan dan kegiatan sosial. Pada September 2021, kami memulai privat Bahasa Inggris dan Jepang dengan konsep pertemanan, di mana proses belajar menjadi ruang untuk saling berbagi dan berkembang. Dari sinilah nama Teman Tumbuh Kembang lahir.",
-	},
-	{
-		year: "2022",
-		subtitle: "Tumbuh bersama",
-		title: "BERTUMBUH BERSAMA ANAK MUDA",
-		description:
-			"Seiring waktu, kegiatan privat semakin berkembang dengan melibatkan mahasiswa dari kampus sekitar sebagai rekan berbagi ilmu. Semangat kebersamaan juga diwujudkan melalui aksi berbagi takjil pada bulan Ramadan 2022, menjadi langkah awal untuk menghadirkan manfaat yang lebih luas bagi masyarakat.",
-	},
-	{
-		year: "2023",
-		subtitle: "Membangun Pondasi",
-		title: "MENYIAPKAN LANGKAH LEBIH LUAS",
-		description:
-			"Semangat untuk terus bertumbuh dan memberi manfaat tetap menjadi bagian dari perjalanan kami. Pengalaman serta keterlibatan anak-anak muda menjadi bekal untuk mengembangkan kegiatan komunitas yang lebih beragam dan menjangkau lebih banyak masyarakat.",
-	},
-	{
-		year: "2024",
-		subtitle: "Dampak Yang Lebih Luas",
-		title: "BERBAGAI MANFAAT MELALUI EDUKASI",
-		description:
-			"Pada Juni 2024, TTK mulai memperluas kontribusinya melalui sharing session edukasi kesehatan bagi para ibu rumah tangga. Kegiatan ini menjadi langkah penting dalam menghadirkan ruang belajar dan berbagi pengetahuan yang lebih dekat dengan kebutuhan masyarakat. Perjalanan kemudian berlanjut melalui berbagai kegiatan edukasi kesehatan di sejumlah tempat.",
-	},
-	{
-		year: "2026",
-		subtitle: "Episode Baru",
-		title: "MENGHADIRKAN RUANG UNTUK TUMBUH",
-		description:
-			"Memasuki tahun 2026, Teman Tumbuh Kembang mengembangkan aktivitasnya melalui dua inisiatif, yaitu Ruang Tenang dan Kutu Kertas. Keduanya hadir dengan fokus berbeda, tetapi membawa semangat yang sama, menciptakan ruang untuk belajar, berbagi, saling mendukung, dan bertumbuh bersama.",
-	},
-];
 
 function StoryTimeline() {
 	const sectionRef = useRef(null);

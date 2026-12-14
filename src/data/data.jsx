@@ -1,0 +1,103 @@
+export const timelineData = [
+	{
+		year: "2021",
+		subtitle: "Awal Mula",
+		title: "BERAWAL DARI SEBUAH PERTEMANAN",
+		description:
+			"Semuanya bermula dari sebuah ide sederhana untuk berbagi manfaat melalui pendidikan dan kegiatan sosial. Pada September 2021, kami memulai privat Bahasa Inggris dan Jepang dengan konsep pertemanan, di mana proses belajar menjadi ruang untuk saling berbagi dan berkembang. Dari sinilah nama Teman Tumbuh Kembang lahir.",
+	},
+	{
+		year: "2022",
+		subtitle: "Tumbuh bersama",
+		title: "BERTUMBUH BERSAMA ANAK MUDA",
+		description:
+			"Seiring waktu, kegiatan privat semakin berkembang dengan melibatkan mahasiswa dari kampus sekitar sebagai rekan berbagi ilmu. Semangat kebersamaan juga diwujudkan melalui aksi berbagi takjil pada bulan Ramadan 2022, menjadi langkah awal untuk menghadirkan manfaat yang lebih luas bagi masyarakat.",
+	},
+	{
+		year: "2023",
+		subtitle: "Membangun Pondasi",
+		title: "MENYIAPKAN LANGKAH LEBIH LUAS",
+		description:
+			"Semangat untuk terus bertumbuh dan memberi manfaat tetap menjadi bagian dari perjalanan kami. Pengalaman serta keterlibatan anak-anak muda menjadi bekal untuk mengembangkan kegiatan komunitas yang lebih beragam dan menjangkau lebih banyak masyarakat.",
+	},
+	{
+		year: "2024",
+		subtitle: "Dampak Yang Lebih Luas",
+		title: "BERBAGAI MANFAAT MELALUI EDUKASI",
+		description:
+			"Pada Juni 2024, TTK mulai memperluas kontribusinya melalui sharing session edukasi kesehatan bagi para ibu rumah tangga. Kegiatan ini menjadi langkah penting dalam menghadirkan ruang belajar dan berbagi pengetahuan yang lebih dekat dengan kebutuhan masyarakat. Perjalanan kemudian berlanjut melalui berbagai kegiatan edukasi kesehatan di sejumlah tempat.",
+	},
+	{
+		year: "2026",
+		subtitle: "Episode Baru",
+		title: "MENGHADIRKAN RUANG UNTUK TUMBUH",
+		description:
+			"Memasuki tahun 2026, Teman Tumbuh Kembang mengembangkan aktivitasnya melalui dua inisiatif, yaitu Ruang Tenang dan Kutu Kertas. Keduanya hadir dengan fokus berbeda, tetapi membawa semangat yang sama, menciptakan ruang untuk belajar, berbagi, saling mendukung, dan bertumbuh bersama.",
+	},
+];
+
+export const links = [
+	{ name: "Beranda", path: "/" },
+	{ name: "Tentang", path: "/tentang-kami" },
+	{ name: "Komunitas", path: "/inisiatif-kami" },
+	{ name: "Galeri", path: "/galeri-foto" },
+];
+
+export const items = [
+	{
+		summary: "Apa itu Teman Tumbuh Kembang?",
+		text: "Teman Tumbuh Kembang merupakan komunitas yang menjadi wadah untuk saling terhubung, belajar, berbagi, dan bertumbuh melalui berbagai kegiatan edukasi, sosial, literasi, serta pemberdayaan masyarakat.",
+	},
+	{
+		summary: "Apa saja inisiatif yang ada di TTK?",
+		text: "Teman Tumbuh Kembang mengembangkan dua inisiatif, yaitu Ruang Tenang yang berfokus pada edukasi kesehatan holistik dan pengembangan diri, serta Kutu Kertas yang mendorong budaya literasi dan kebiasaan membaca.",
+	},
+	{
+		summary: "Apa itu Ruang Tenang?",
+		text: "Ruang Tenang Ns Yayu merupakan wadah edukasi, pendampingan, dan pengembangan diri berbasis komunitas yang berfokus pada kesehatan holistik, mencakup aspek fisik, mental, emosional, sosial, dan spiritual.",
+	},
+	{
+		summary: "Apa itu Kutu Kertas?",
+		text: "Kutu Kertas merupakan klub baca yang mendorong kebiasaan membaca, memperluas wawasan, serta menghadirkan ruang yang nyaman untuk berbagi cerita dan berdiskusi melalui kegiatan literasi.",
+	},
+	{
+		summary: "Apakah TTK menerima kolaborasi?",
+		text: "Tentu. Teman Tumbuh Kembang terbuka untuk berkolaborasi dengan sekolah, institusi pendidikan, komunitas, maupun mitra lainnya. Kolaborasi dapat diwujudkan melalui berbagai kegiatan, seperti sharing session dan edukasi kesehatan berbasis hypnotherapy bersama Ruang Tenang, serta kegiatan klub baca seperti Silent Reading bersama Kutu Kertas.",
+	},
+	{
+		summary:
+			"Bagaimana cara mengikuti kegiatan atau menjalin kolaborasi dengan TTK?",
+		text: "Anda dapat menghubungi Teman Tumbuh Kembang melalui kontak atau media sosial yang tersedia pada website. Sampaikan ketertarikan Anda untuk mengikuti kegiatan atau mengajukan kolaborasi bersama Ruang Tenang maupun Kutu Kertas.",
+	},
+];
+
+export const cards = [
+	{
+		img: "src/assets/images/logo/logo-ruangtenang.jpeg",
+		header: "Ruang Tenang",
+		text: "Ruang edukasi kesehatan mental bagi orang tua untuk membangun pola asuh yang suportif dan regulasi emosi yang sehat di lingkungan keluarga.",
+		path: "/inisiatif/ruang-tenang",
+	},
+	{
+		img: "src/assets/images/logo/logo-kutukertas.jpg",
+		header: "Kutu Kertas",
+		text: "Gerakan gemar membaca bagi pelajar, sekaligus ruang aman untuk memperluas wawasan dan saling berbagi cerita",
+		path: "/inisiatif/kutu-kertas",
+	},
+];
+
+export const itemsNav = [
+	{ href: "/", label: "Beranda" },
+	{ href: "/tentang-kami", label: "Tentang" },
+	{ href: "/inisiatif-kami", label: "Komunitas" },
+	{ href: "/galeri-foto", label: "Galeri" },
+];
+
+export const photos = [
+	{ src: "src/assets/images/documentation/ruang-tenang/doc19.jpeg" },
+	{ src: "src/assets/images/documentation/ruang-tenang/doc21.jpeg" },
+	{ src: "src/assets/images/documentation/kutu-kertas/doc1.jpeg" },
+	{ src: "src/assets/images/documentation/ruang-tenang/doc11.jpeg" },
+	{ src: "src/assets/images/documentation/kutu-kertas/doc6.jpeg" },
+	{ src: "src/assets/images/documentation/kutu-kertas/doc9.jpeg" },
+];

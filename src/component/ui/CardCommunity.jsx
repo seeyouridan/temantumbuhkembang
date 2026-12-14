@@ -1,22 +1,5 @@
 import { Link } from "react-router-dom";
-
-import Logo1 from "@/assets/images/logo/logo-ruangtenang.jpeg";
-import Logo2 from "@/assets/images/logo/logo-kutukertas.jpg";
-
-const cards = [
-	{
-		img: Logo1,
-		header: "Ruang Tenang",
-		text: "Ruang edukasi kesehatan mental bagi orang tua untuk membangun pola asuh yang suportif dan regulasi emosi yang sehat di lingkungan keluarga.",
-		path: "/inisiatif/ruang-tenang",
-	},
-	{
-		img: Logo2,
-		header: "Kutu Kertas",
-		text: "Gerakan gemar membaca bagi pelajar, sekaligus ruang aman untuk memperluas wawasan dan saling berbagi cerita",
-		path: "/inisiatif/kutu-kertas",
-	},
-];
+import { cards } from "@/data/data"
 
 function CardCommunity() {
 	return (

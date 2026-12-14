@@ -1,17 +1,11 @@
 import { Link } from "react-router-dom";
-
-const items = [
-	{ href: "/", label: "Beranda" },
-	{ href: "/tentang-kami", label: "Tentang" },
-	{ href: "/inisiatif-kami", label: "Komunitas" },
-	{ href: "/galeri-foto", label: "Galeri" },
-];
+import { itemsNav } from "@/data/data";
 
 function NavItem() {
 	return (
 		<>
 			<ul className="flex gap-6 font-medium lg:text-[16px] md:text-sm">
-				{items.map((item, index) => {
+				{itemsNav.map((item, index) => {
 					return (
 						<li key={index}>
 							<Link

@@ -1,21 +1,7 @@
 import Rectangle from "@/component/svg/rectangle.svg";
 import PhotoGrid from "@/component/ui/PhotoGrid";
 
-import Doc19 from "@/assets/images/documentation/ruang-tenang/doc19.jpeg";
-import Doc21 from "@/assets/images/documentation/ruang-tenang/doc21.jpeg";
-import Doc1 from "@/assets/images/documentation/kutu-kertas/doc1.jpeg";
-import Doc11 from "@/assets/images/documentation/ruang-tenang/doc11.jpeg";
-import Doc6 from "@/assets/images/documentation/kutu-kertas/doc6.jpeg";
-import Doc9 from "@/assets/images/documentation/kutu-kertas/doc9.jpeg";
-
-const Photos = [
-	{ src: Doc19 },
-	{ src: Doc21 },
-	{ src: Doc1 },
-	{ src: Doc11 },
-	{ src: Doc6 },
-	{ src: Doc9 },
-];
+import { photos } from "@/data/data";
 
 function GalleryLanding() {
 	return (
@@ -33,7 +19,7 @@ function GalleryLanding() {
 
 				<div className="text-center">
 					<PhotoGrid
-						photos={Photos.map((photo) => ({
+						photos={photos.map((photo) => ({
 							file: photo.src,
 							alt: "Dokumentasi kegiatan",
 							mask: Rectangle,

@@ -1,14 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { links } from "@/data/data";
 
 import NavItem from "@/component/ui/NavItem";
-
-const links = [
-	{ name: "Beranda", path: "/" },
-	{ name: "Tentang", path: "/tentang-kami" },
-	{ name: "Komunitas", path: "/inisiatif-kami" },
-	{ name: "Galeri", path: "/galeri-foto" },
-];
 
 function Navbar() {
 	const [isOpen, setIsOpen] = useState(false);
