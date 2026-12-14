@@ -120,3 +120,22 @@ export const founders = [
 		image: "src/assets/images/profile-2.jpeg",
 	},
 ];
+
+export const cardsDuty = [
+	{
+		header: "Edukasi Kesehatan",
+		text: "Edukasi kesehatan mental yang mudah dipahami semua usia.",
+	},
+	{
+		header: "Literasi dan Pembelajaran",
+		text: "Menumbuhkan minat baca dan belajar yang menyenangkan.",
+	},
+	{
+		header: "Dukungan Sebaya",
+		text: "Ruang saling mendengar dan menguatkan sebagai teman sebaya.",
+	},
+	{
+		header: "Tindakan Sosial",
+		text: "Aksi nyata untuk lingkungan, seperti berbagi takjil hingga gerakan warga.",
+	},
+];

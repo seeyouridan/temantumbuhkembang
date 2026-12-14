@@ -2,9 +2,10 @@ import Navbar from "@/component/layout/Navbar";
 import HeroAboutIntro from "@/component/layout/hero/HeroAboutIntro";
 import HeroAbout from "@/component/layout/hero/HeroAbout";
 import StoryAbout from "@/component/layout/section/StoryAbout";
-import Footer from "@/component/layout/Footer";
 import StoryTimeline from "@/component/layout/section/StoryTimeline";
 import FounderAbout from "@/component/layout/section/FounderAbout";
+import OurDuty from "@/component/layout/section/OurDuty";
+import Footer from "@/component/layout/Footer";
 
 import BackgroundImage from "@/assets/images/stock-img/img2.jpg";
 
@@ -43,6 +44,12 @@ function About() {
 				<section className="min-h-svh flex items-center" id="pendiri">
 					<div className="w-full px-[15%]">
 						<FounderAbout />
+					</div>
+				</section>
+
+				<section className="min-h-svh flex items-center">
+					<div className="px-[8%]">
+						<OurDuty />
 					</div>
 				</section>
 
