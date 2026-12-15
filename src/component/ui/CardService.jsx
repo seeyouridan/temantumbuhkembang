@@ -10,7 +10,7 @@ function CardService() {
 				>
 					<div className="card-body text-[#121212]">
 						<div className="flex items-center justify-between">
-							<i className={`fa-solid ${cards.icon} text-2xl`}></i>
+							<i className={`fa-solid ${cards.icon} text-2xl text-[#94967e]`}></i>
 							<span className="text-xl leading-none">0{index + 1}</span>
 						</div>
 
