@@ -3,6 +3,7 @@ import Navbar from "@/component/layout/Navbar";
 import BackgroundImage from "@/assets/images/stock-img/img6.jpg";
 import HeroRuangTenang from "@/component/layout/hero/HeroRuangTenang";
 import AboutRuangTenang from "@/component/layout/section/AboutRuangTenang";
+import Background from "@/component/layout/section/Background";
 
 function RuangTenang() {
 	return (
@@ -30,6 +31,12 @@ function RuangTenang() {
 				<section className="min-h-svh flex items-center" id="about-ruangtenang">
 					<div className="w-full px-[15%]">
 						<AboutRuangTenang />
+					</div>
+				</section>
+
+				<section className="min-h-svh flex items-center">
+					<div className="w-full px-[15%]">
+						<Background />
 					</div>
 				</section>
 			</main>

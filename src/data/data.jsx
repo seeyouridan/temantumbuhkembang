@@ -139,3 +139,37 @@ export const cardsDuty = [
 		text: "Aksi nyata untuk lingkungan, seperti berbagi takjil hingga gerakan warga.",
 	},
 ];
+
+export const iconCard = [
+	{
+		icon: "fa-heart-pulse",
+		header: "Mental",
+	},
+	{
+		icon: "fa-masks-theater",
+		header: "Emosional",
+	},
+	{
+		icon: "fa-battery-three-quarters",
+		header: "Sosial",
+	},
+	{
+		icon: "fa-hand-holding-heart",
+		header: "Spiritual",
+	},
+];
+
+export const imgStack = [
+	{
+		src: "/src/assets/images/documentation/ruang-tenang/doc23.jpeg",
+		alt: "Gambar 1",
+	},
+	{
+		src: "/src/assets/images/documentation/ruang-tenang/doc6.jpeg",
+		alt: "Gambar 2",
+	},
+	{
+		src: "/src/assets/images/documentation/ruang-tenang/doc16.jpeg",
+		alt: "Gambar 3",
+	},
+];
