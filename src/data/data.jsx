@@ -206,3 +206,35 @@ export const cardContent = [
         text: "Mendorong kemandirian dan potensi diri.",
     },
 ];
+
+export const cardService = [
+    {
+        icon: "fa-handshake",
+        title: "Empati",
+        text: "Mendengarkan dan memahami tanpa menghakimi.",
+    },
+    {
+        icon: "fa-medal",
+        title: "Profesional",
+        text: "Berlandaskan ilmu, kompetensi, dan etika.",
+    },
+    {
+        icon: "fa-heart",
+        title: "Penerimaan",
+        text: "Menghargai keunikan setiap individu.",
+    },
+    {
+        icon: "fa-eye",
+        title: "Kesadaran",
+        text: "Memahami diri, kesehatan, dan emosi.",
+    },
+];
+
+export const methods = [
+	{ title: "Edukasi Kesehatan", text: "Berbasis pengetahuan dan pengalaman keperawatan." },
+	{ title: "Pendampingan Humanis", text: "Berpusat pada individu dan menghargai pilihan peserta." },
+	{ title: "Hypnotherapy & Relaksasi", text: "Sesuai kompetensi dan kebutuhan." },
+	{ title: "Pengelolaan Emosi", text: "Latihan pengelolaan emosi dan kesadaran diri." },
+	{ title: "Pembelajaran Partisipatif", text: "Mendorong pengembangan diri dan keterlibatan peserta." },
+	{ title: "Penguatan Spiritualitas", text: "Sesuai konteks dan kebutuhan peserta." },
+];

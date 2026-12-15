@@ -1,10 +1,12 @@
-import Navbar from "@/component/layout/Navbar";
+import BackgroundImage1 from "@/assets/images/stock-img/img6.jpg";
+import BackgroundImage2 from "@/assets/images/documentation/ruang-tenang/doc1.jpeg";
 
-import BackgroundImage from "@/assets/images/stock-img/img6.jpg";
+import Navbar from "@/component/layout/Navbar";
 import HeroRuangTenang from "@/component/layout/hero/HeroRuangTenang";
 import AboutRuangTenang from "@/component/layout/section/AboutRuangTenang";
 import Background from "@/component/layout/section/Background";
 import OurBelieve from "@/component/layout/section/OurBelieve";
+import OurService from "@/component/layout/section/OurService";
 
 function RuangTenang() {
 	return (
@@ -16,7 +18,7 @@ function RuangTenang() {
 					<div
 						className="absolute inset-0 bg-cover bg-center bg-no-repeat brightness-30 -scale-x-100"
 						style={{
-							backgroundImage: `url(${BackgroundImage})`,
+							backgroundImage: `url(${BackgroundImage1})`,
 						}}
 					/>
 					<div
@@ -39,6 +41,23 @@ function RuangTenang() {
 				<section className="py-20 flex items-center">
 					<div className="w-full px-[8%]">
 						<OurBelieve />
+					</div>
+				</section>
+
+				<section className="min-h-svh relative flex items-center py-20">
+					<div
+						className="absolute inset-0 bg-cover bg-center bg-no-repeat brightness-30 -scale-x-100"
+						style={{
+							backgroundImage: `url(${BackgroundImage2})`,
+						}}
+					/>
+					<div
+						aria-hidden="true"
+						className="pointer-events-none absolute inset-x-0 top-0 h-[20%] bg-linear-to-b from-[#121212] via-[#121212]/70 to-transparent"
+					/>
+
+					<div className="relative z-10 w-full px-[15%]">
+						<OurService />
 					</div>
 				</section>
 			</main>
