@@ -4,7 +4,7 @@ import stockImg from "@/assets/images/stock-img/img12.jpg";
 function AboutRuangTenang() {
 	return (
 		<>
-			<div className="py-20 flex flex-col gap-8">
+			<div className="py-20 flex flex-col gap-8" id="about-ruangtenang">
 				<div className="text-center flex flex-col gap-4">
 					<span className="text-[#121212]/60">
 						SEBUAH RUANG UNTUK TUMBUH BERSAMA
