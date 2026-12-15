@@ -173,3 +173,36 @@ export const imgStack = [
 		alt: "Gambar 3",
 	},
 ];
+
+export const cardContent = [
+    {
+        icon: "fa-handshake",
+        title: "Empati",
+        text: "Mendengarkan dan memahami tanpa menghakimi.",
+    },
+    {
+        icon: "fa-medal",
+        title: "Profesional",
+        text: "Berlandaskan ilmu, kompetensi, dan etika.",
+    },
+    {
+        icon: "fa-heart",
+        title: "Penerimaan",
+        text: "Menghargai keunikan setiap individu.",
+    },
+    {
+        icon: "fa-eye",
+        title: "Kesadaran",
+        text: "Memahami diri, kesehatan, dan emosi.",
+    },
+    {
+        icon: "fa-sun",
+        title: "Spiritualitas",
+        text: "Menguatkan rasa syukur dan pemaknaan hidup.",
+    },
+    {
+        icon: "fa-seedling",
+        title: "Pemberdayaan",
+        text: "Mendorong kemandirian dan potensi diri.",
+    },
+];

@@ -4,6 +4,7 @@ import BackgroundImage from "@/assets/images/stock-img/img6.jpg";
 import HeroRuangTenang from "@/component/layout/hero/HeroRuangTenang";
 import AboutRuangTenang from "@/component/layout/section/AboutRuangTenang";
 import Background from "@/component/layout/section/Background";
+import OurBelieve from "@/component/layout/section/OurBelieve";
 
 function RuangTenang() {
 	return (
@@ -28,15 +29,16 @@ function RuangTenang() {
 					</div>
 				</section>
 
-				<section className="min-h-svh flex items-center" id="about-ruangtenang">
+				<section className="min-h-svh flex items-center">
 					<div className="w-full px-[15%]">
 						<AboutRuangTenang />
+						<Background />
 					</div>
 				</section>
 
-				<section className="min-h-svh flex items-center">
-					<div className="w-full px-[15%]">
-						<Background />
+				<section className="py-20 flex items-center">
+					<div className="w-full px-[8%]">
+						<OurBelieve />
 					</div>
 				</section>
 			</main>
