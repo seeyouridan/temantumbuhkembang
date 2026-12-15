@@ -58,7 +58,7 @@ function CommunitySection() {
 								</div>
 							</a>
 						</div>
-						<Link className="text-[20px]">Selengkapnya</Link>
+						<Link to="/inisiatif/ruang-tenang" className="text-[20px]">Selengkapnya</Link>
 					</div>
 				</div>
 			</div>
@@ -85,7 +85,7 @@ function CommunitySection() {
 								</div>
 							</a>
 						</div>
-						<Link className="text-[20px]">Selengkapnya</Link>
+						<Link to="/inisiatif/kutu-kertas" className="text-[20px]">Selengkapnya</Link>
 					</div>
 				</div>
 				<div className="col-span-1 row-span-1 h-full">

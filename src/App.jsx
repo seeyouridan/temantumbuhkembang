@@ -5,6 +5,9 @@ import Tentang from "@/pages/about/About";
 import Komunitas from "@/pages/community/Community";
 import Galeri from "@/pages/gallery/Gallery";
 
+import RuangTenang from "@/pages/community/RuangTenang";
+import KutuKertas from "@/pages/community/KutuKertas";
+
 import NotFound from "@/pages/404";
 
 import useScrollToTop from "@/hooks/useScrollToTop";
@@ -23,6 +26,10 @@ function App() {
 				<Route path="tentang-kami" element={<Tentang />} />
 				<Route path="inisiatif-kami" element={<Komunitas />} />
 				<Route path="galeri-foto" element={<Galeri />} />
+
+				{/* community page */}
+				<Route path="inisiatif/ruang-tenang" element={<RuangTenang />} />
+				<Route path="inisiatif/kutu-kertas" element={<KutuKertas />} />
 
 				{/* 404 */}
 				<Route path="*" element={<NotFound />} />
