@@ -1,0 +1,39 @@
+import Navbar from "@/component/layout/Navbar";
+
+import BackgroundImage from "@/assets/images/stock-img/img6.jpg";
+import HeroRuangTenang from "@/component/layout/hero/HeroRuangTenang";
+
+function RuangTenang() {
+	return (
+		<>
+			<Navbar />
+
+			<main className="w-full">
+				<section className="min-h-svh relative flex items-center">
+					<div
+						className="absolute inset-0 bg-cover bg-center bg-no-repeat brightness-30 -scale-x-100"
+						style={{
+							backgroundImage: `url(${BackgroundImage})`,
+						}}
+					/>
+					<div
+						aria-hidden="true"
+						className="pointer-events-none absolute inset-x-0 top-0 h-[20%] bg-linear-to-b from-[#121212] via-[#121212]/70 to-transparent"
+					/>
+
+					<div className="relative z-10 w-full px-[15%]">
+						<HeroRuangTenang />
+					</div>
+				</section>
+
+				{/* <section className="min-h-svh flex items-center">
+					<div className="w-full px-[15%]">
+
+					</div>
+				</section> */}
+			</main>
+		</>
+	);
+}
+
+export default RuangTenang;
