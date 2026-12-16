@@ -6,7 +6,7 @@ function CardBackground() {
 			{iconCard.map((icons, index) => {
 				return (
 					<div
-						className="card bg-[#f8f4e9] w-50 h-50 shadow-sm pt-6.5"
+						className="card bg-[#f8f4e9] w-50 h-50 shadow-sm pt-6.5 border border-[#121212]"
 						key={index}
 					>
 						<div className="m-auto flex h-25 w-25 items-center justify-center rounded-full bg-[#94967e]">
