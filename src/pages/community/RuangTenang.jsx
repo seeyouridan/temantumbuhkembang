@@ -11,6 +11,7 @@ import OurService from "@/component/layout/section/OurService";
 import FounderRuangTenang from "@/component/layout/section/FounderRuangTenang";
 import ColabSection from "@/component/layout/section/ColabSection";
 import CtaRuangTenang from "@/component/layout/cta/CtaRuangTenang";
+import GalleryRuangTenang from "@/component/layout/section/GalleryRuangTenang";
 import Footer from "@/component/layout/Footer";
 
 function RuangTenang() {
@@ -77,6 +78,12 @@ function RuangTenang() {
 				<section className="pt-8 pb-20 flex items-center">
 					<div className="w-full px-[8%]">
 						<CtaRuangTenang />
+					</div>
+				</section>
+
+				<section className="min-h-svh flex items-center">
+					<div className="w-full px-[15%]">
+						<GalleryRuangTenang />
 					</div>
 				</section>
 

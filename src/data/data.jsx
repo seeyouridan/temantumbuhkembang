@@ -329,3 +329,12 @@ export const linksCta = [
 		icon: "fa-tiktok",
 	},
 ];
+
+export const documentation = [
+	{ src: "/src/assets/images/documentation/ruang-tenang/doc24.jpeg" },
+	{ src: "/src/assets/images/documentation/ruang-tenang/doc21.jpeg" },
+	{ src: "/src/assets/images/documentation/ruang-tenang/doc19.jpeg" },
+	{ src: "/src/assets/images/documentation/ruang-tenang/doc25.jpeg" },
+	{ src: "/src/assets/images/documentation/ruang-tenang/doc17.jpeg" },
+	{ src: "/src/assets/images/documentation/ruang-tenang/doc11.jpeg" },
+];
