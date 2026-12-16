@@ -13,7 +13,7 @@ function Navbar() {
 				className={`flex justify-between items-center bg-[#121212]/50 backdrop-blur-md pl-4 pr-4 py-4 transition-all ease-in-out ${isOpen ? "rounded-t-3xl rounded-b-none" : "rounded-t-[50px] rounded-b-[50px]"}`}
 			>
 				<div className="flex gap-4">
-					<Link href="/">
+					<Link to="/">
 						<img src="/logo-1.png" className="h-12 rounded-full" alt="icon" />
 					</Link>
 
