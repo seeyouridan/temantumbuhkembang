@@ -175,66 +175,117 @@ export const imgStack = [
 ];
 
 export const cardContent = [
-    {
-        icon: "fa-handshake",
-        title: "Empati",
-        text: "Mendengarkan dan memahami tanpa menghakimi.",
-    },
-    {
-        icon: "fa-medal",
-        title: "Profesional",
-        text: "Berlandaskan ilmu, kompetensi, dan etika.",
-    },
-    {
-        icon: "fa-heart",
-        title: "Penerimaan",
-        text: "Menghargai keunikan setiap individu.",
-    },
-    {
-        icon: "fa-eye",
-        title: "Kesadaran",
-        text: "Memahami diri, kesehatan, dan emosi.",
-    },
-    {
-        icon: "fa-sun",
-        title: "Spiritualitas",
-        text: "Menguatkan rasa syukur dan pemaknaan hidup.",
-    },
-    {
-        icon: "fa-seedling",
-        title: "Pemberdayaan",
-        text: "Mendorong kemandirian dan potensi diri.",
-    },
+	{
+		icon: "fa-handshake",
+		title: "Empati",
+		text: "Mendengarkan dan memahami tanpa menghakimi.",
+	},
+	{
+		icon: "fa-medal",
+		title: "Profesional",
+		text: "Berlandaskan ilmu, kompetensi, dan etika.",
+	},
+	{
+		icon: "fa-heart",
+		title: "Penerimaan",
+		text: "Menghargai keunikan setiap individu.",
+	},
+	{
+		icon: "fa-eye",
+		title: "Kesadaran",
+		text: "Memahami diri, kesehatan, dan emosi.",
+	},
+	{
+		icon: "fa-sun",
+		title: "Spiritualitas",
+		text: "Menguatkan rasa syukur dan pemaknaan hidup.",
+	},
+	{
+		icon: "fa-seedling",
+		title: "Pemberdayaan",
+		text: "Mendorong kemandirian dan potensi diri.",
+	},
 ];
 
 export const cardService = [
-    {
-        icon: "fa-handshake",
-        title: "Empati",
-        text: "Mendengarkan dan memahami tanpa menghakimi.",
-    },
-    {
-        icon: "fa-medal",
-        title: "Profesional",
-        text: "Berlandaskan ilmu, kompetensi, dan etika.",
-    },
-    {
-        icon: "fa-heart",
-        title: "Penerimaan",
-        text: "Menghargai keunikan setiap individu.",
-    },
-    {
-        icon: "fa-eye",
-        title: "Kesadaran",
-        text: "Memahami diri, kesehatan, dan emosi.",
-    },
+	{
+		icon: "fa-handshake",
+		title: "Empati",
+		text: "Mendengarkan dan memahami tanpa menghakimi.",
+	},
+	{
+		icon: "fa-medal",
+		title: "Profesional",
+		text: "Berlandaskan ilmu, kompetensi, dan etika.",
+	},
+	{
+		icon: "fa-heart",
+		title: "Penerimaan",
+		text: "Menghargai keunikan setiap individu.",
+	},
+	{
+		icon: "fa-eye",
+		title: "Kesadaran",
+		text: "Memahami diri, kesehatan, dan emosi.",
+	},
 ];
 
 export const methods = [
-	{ title: "Edukasi Kesehatan", text: "Berbasis pengetahuan dan pengalaman keperawatan." },
-	{ title: "Pendampingan Humanis", text: "Berpusat pada individu dan menghargai pilihan peserta." },
-	{ title: "Hypnotherapy & Relaksasi", text: "Sesuai kompetensi dan kebutuhan." },
-	{ title: "Pengelolaan Emosi", text: "Latihan pengelolaan emosi dan kesadaran diri." },
-	{ title: "Pembelajaran Partisipatif", text: "Mendorong pengembangan diri dan keterlibatan peserta." },
-	{ title: "Penguatan Spiritualitas", text: "Sesuai konteks dan kebutuhan peserta." },
+	{
+		title: "Edukasi Kesehatan",
+		text: "Berbasis pengetahuan dan pengalaman keperawatan.",
+	},
+	{
+		title: "Pendampingan Humanis",
+		text: "Berpusat pada individu dan menghargai pilihan peserta.",
+	},
+	{
+		title: "Hypnotherapy & Relaksasi",
+		text: "Sesuai kompetensi dan kebutuhan.",
+	},
+	{
+		title: "Pengelolaan Emosi",
+		text: "Latihan pengelolaan emosi dan kesadaran diri.",
+	},
+	{
+		title: "Pembelajaran Partisipatif",
+		text: "Mendorong pengembangan diri dan keterlibatan peserta.",
+	},
+	{
+		title: "Penguatan Spiritualitas",
+		text: "Sesuai konteks dan kebutuhan peserta.",
+	},
+];
+
+export const cardProgram = [
+	{
+		icon: "fa-comments",
+		title: "Konsultasi & Pendamping",
+		text: "Sesi individu maupun kelompok.",
+	},
+	{
+		icon: "fa-book-open",
+		title: "Kelas Edukasi",
+		text: "Kesehatan, parenting, dan pengembangan diri.",
+	},
+	{
+		icon: "fa-user-group",
+		title: "Pelatihan",
+		text: "Workshop, sharing session, dan kelas tematik.",
+	},
+	{
+		icon: "fa-desktop",
+		title: "Seminar",
+		text: "Seminar kesehatan dan kesejahteraan.",
+	},
+	{
+		icon: "fa-hand-holding",
+		title: "Pemberdayaan",
+		text: "Program edukasi dan kegiatan sosial.",
+	},
+	{
+		icon: "fa-camera",
+		title: "Konten Digital",
+		text: "Artikel, poster, dan video edukasi.",
+	},
 ];
