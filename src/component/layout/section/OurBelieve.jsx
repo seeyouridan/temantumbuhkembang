@@ -5,7 +5,7 @@ function OurBelieve() {
 		<>
 			<div
 				id="section-landing"
-				className="px-[9%] py-20 bg-[#f8f4e9] rounded-3xl"
+				className="px-[9%] py-20 bg-[#f8f4e9] rounded-3xl border border-[#121212]"
 			>
 				<div className="text-center flex flex-col gap-4">
 					<span className="text-[#121212]/60">APA YANG KAMI YAKINI</span>
