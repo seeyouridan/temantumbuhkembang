@@ -6,7 +6,7 @@ import HeroRuangTenang from "@/component/layout/hero/HeroRuangTenang";
 import AboutRuangTenang from "@/component/layout/section/AboutRuangTenang";
 import Background from "@/component/layout/section/Background";
 import OurBelieve from "@/component/layout/section/OurBelieve";
-import OurService from "@/component/layout/section/OurService";
+import OurProgram from "@/component/layout/section/OurProgram";
 
 function RuangTenang() {
 	return (
@@ -57,7 +57,7 @@ function RuangTenang() {
 					/>
 
 					<div className="relative z-10 w-full px-[15%]">
-						<OurService />
+						<OurProgram />
 					</div>
 				</section>
 			</main>
