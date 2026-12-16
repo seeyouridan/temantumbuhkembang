@@ -8,6 +8,7 @@ import Background from "@/component/layout/section/Background";
 import OurBelieve from "@/component/layout/section/OurBelieve";
 import OurProgram from "@/component/layout/section/OurProgram";
 import OurService from "@/component/layout/section/OurService";
+import FounderRuangTenang from "@/component/layout/section/FounderRuangTenang";
 import Footer from "@/component/layout/Footer";
 
 function RuangTenang() {
@@ -61,6 +62,12 @@ function RuangTenang() {
 					<div className="relative z-10 w-full px-[15%]">
 						<OurService />
 						<OurProgram />
+					</div>
+				</section>
+
+				<section className="min-h-svh flex items-center">
+					<div className="w-full px-[15%]">
+						<FounderRuangTenang />
 					</div>
 				</section>
 
