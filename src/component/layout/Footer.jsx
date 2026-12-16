@@ -7,7 +7,7 @@ import Logo from "@/assets/images/logo/logo-temantumbuhkembang.png";
 function Footer() {
 	return (
 		<>
-			<div className="px-[15%] w-full">
+			<div className="px-[15%] w-full" id="hubungi-kami">
 				<CtaLanding />
 			</div>
 
@@ -44,10 +44,10 @@ function Footer() {
 				</nav>
 				<nav>
 					<h6 className="footer-title">Inisiatif</h6>
-					<Link to="/" className="link link-hover">
+					<Link to="/inisiatif/ruang-tenang" className="link link-hover">
 						Ruang Tenang
 					</Link>
-					<Link to="/" className="link link-hover">
+					<Link to="/inisiatif/kutu-kertas" className="link link-hover">
 						Kutu Kertas
 					</Link>
 				</nav>
