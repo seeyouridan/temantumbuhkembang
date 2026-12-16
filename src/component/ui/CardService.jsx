@@ -8,16 +8,13 @@ function CardService() {
 					className="card w-full bg-[#f8f4e9] rounded-3xl shadow-sm h-50"
 					key={cards.title}
 				>
-					<div className="card-body text-[#121212]">
+					<div className="card-body text-[#121212] flex flex-col gap-4">
 						<div className="flex items-center justify-between">
 							<i className={`fa-solid ${cards.icon} text-2xl text-[#94967e]`}></i>
 							<span className="text-xl leading-none">0{index + 1}</span>
 						</div>
-
-						<br />
-
-						<h2 className="card-title">{cards.title}</h2>
-						<p className="text-[15px]">{cards.text}</p>
+						<h2 className="card-title text-[20px]">{cards.title}</h2>
+						<p className="text-[12px]">{cards.text}</p>
 					</div>
 				</div>
 			))}

@@ -207,56 +207,6 @@ export const cardContent = [
 	},
 ];
 
-export const cardService = [
-	{
-		icon: "fa-handshake",
-		title: "Empati",
-		text: "Mendengarkan dan memahami tanpa menghakimi.",
-	},
-	{
-		icon: "fa-medal",
-		title: "Profesional",
-		text: "Berlandaskan ilmu, kompetensi, dan etika.",
-	},
-	{
-		icon: "fa-heart",
-		title: "Penerimaan",
-		text: "Menghargai keunikan setiap individu.",
-	},
-	{
-		icon: "fa-eye",
-		title: "Kesadaran",
-		text: "Memahami diri, kesehatan, dan emosi.",
-	},
-];
-
-export const methods = [
-	{
-		title: "Edukasi Kesehatan",
-		text: "Berbasis pengetahuan dan pengalaman keperawatan.",
-	},
-	{
-		title: "Pendampingan Humanis",
-		text: "Berpusat pada individu dan menghargai pilihan peserta.",
-	},
-	{
-		title: "Hypnotherapy & Relaksasi",
-		text: "Sesuai kompetensi dan kebutuhan.",
-	},
-	{
-		title: "Pengelolaan Emosi",
-		text: "Latihan pengelolaan emosi dan kesadaran diri.",
-	},
-	{
-		title: "Pembelajaran Partisipatif",
-		text: "Mendorong pengembangan diri dan keterlibatan peserta.",
-	},
-	{
-		title: "Penguatan Spiritualitas",
-		text: "Sesuai konteks dan kebutuhan peserta.",
-	},
-];
-
 export const cardProgram = [
 	{
 		icon: "fa-comments",
@@ -287,5 +237,55 @@ export const cardProgram = [
 		icon: "fa-camera",
 		title: "Konten Digital",
 		text: "Artikel, poster, dan video edukasi.",
+	},
+];
+
+export const methods = [
+	{
+		title: "Edukasi Kesehatan",
+		text: "Berbasis pengetahuan dan pengalaman keperawatan.",
+	},
+	{
+		title: "Pendampingan Humanis",
+		text: "Berpusat pada individu dan menghargai pilihan peserta.",
+	},
+	{
+		title: "Hypnotherapy & Relaksasi",
+		text: "Sesuai kompetensi dan kebutuhan.",
+	},
+	{
+		title: "Pengelolaan Emosi",
+		text: "Latihan pengelolaan emosi dan kesadaran diri.",
+	},
+	{
+		title: "Pembelajaran Partisipatif",
+		text: "Mendorong pengembangan diri dan keterlibatan peserta.",
+	},
+	{
+		title: "Penguatan Spiritualitas",
+		text: "Sesuai konteks dan kebutuhan peserta.",
+	},
+];
+
+export const cardService = [
+	{
+		icon: "fa-shield-heart",
+		title: "Ruang Pulih",
+		text: "Pemulihan dan pengelolaan diri, Hypnotherapy, relaksasi, dan kesadaran diri.",
+	},
+	{
+		icon: "fa-hand-holding-heart",
+		title: "Ruang Sehat",
+		text: "Edukasi kesehatan. Kesehatan perempuan, mental, dan pola hidup sehat.",
+	},
+	{
+		icon: "fa-arrow-trend-up",
+		title: "Ruang Tubuh",
+		text: "Pengembangan potensi. Parenting, kepercayaan diri, dan keterampilan belajar.",
+	},
+	{
+		icon: "fa-hands-praying",
+		title: "Ruang Syukur",
+		text: "Penguatan spiritual. Refleksi diri, muhasabah, dan pemaknaan hidup.",
 	},
 ];

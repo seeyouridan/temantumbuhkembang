@@ -59,8 +59,8 @@ function RuangTenang() {
 					/>
 
 					<div className="relative z-10 w-full px-[15%]">
-						<OurProgram />
 						<OurService />
+						<OurProgram />
 					</div>
 				</section>
 
