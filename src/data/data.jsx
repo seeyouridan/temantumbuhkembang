@@ -308,3 +308,24 @@ export const colabCard = [
 		header: "Mitra Profrsional",
 	},
 ];
+
+export const linksCta = [
+	{
+		href: "https://www.instagram.com/yayu_purnamasari_nw/",
+		text: "Instagram",
+		username: "@yayu_purnamasari_nw",
+		icon: "fa-instagram",
+	},
+	{
+		href: "https://web.facebook.com/yayu.purnamasari.5",
+		text: "Facebook",
+		username: "Yayu Purnamasari",
+		icon: "fa-facebook",
+	},
+	{
+		href: "https://www.tiktok.com/@ns.yayupurnamasari",
+		text: "TikTok",
+		username: "Ns.Yayu Purnamasari",
+		icon: "fa-tiktok",
+	},
+];

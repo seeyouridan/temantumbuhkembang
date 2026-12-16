@@ -10,6 +10,7 @@ import OurProgram from "@/component/layout/section/OurProgram";
 import OurService from "@/component/layout/section/OurService";
 import FounderRuangTenang from "@/component/layout/section/FounderRuangTenang";
 import ColabSection from "@/component/layout/section/ColabSection";
+import CtaRuangTenang from "@/component/layout/cta/CtaRuangTenang";
 import Footer from "@/component/layout/Footer";
 
 function RuangTenang() {
@@ -70,6 +71,12 @@ function RuangTenang() {
 					<div className="w-full px-[15%]">
 						<FounderRuangTenang />
 						<ColabSection />
+					</div>
+				</section>
+
+				<section className="pt-8 pb-20 flex items-center">
+					<div className="w-full px-[8%]">
+						<CtaRuangTenang />
 					</div>
 				</section>
 
