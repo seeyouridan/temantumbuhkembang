@@ -3,7 +3,7 @@ import CardColab from "@/component/ui/CardColab";
 function ColabSection() {
 	return (
 		<>
-			<div className="pt-20 flex flex-col gap-8">
+			<div className="pt-20 flex flex-col gap-8" id="connect">
 				<div className="flex flex-col gap-4">
 					<span className="text-[#121212]/60">MARI BERKOLABORASI</span>
 					<h1 className="heading">Bertumbuh Lebih Baik, Bersama</h1>
@@ -14,9 +14,9 @@ function ColabSection() {
 					</p>
 				</div>
 
-                <div className="flex flex-wrap gap-8 justify-center">
-                    <CardColab />
-                </div>
+				<div className="flex flex-wrap gap-8 justify-center">
+					<CardColab />
+				</div>
 			</div>
 		</>
 	);
