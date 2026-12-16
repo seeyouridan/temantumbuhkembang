@@ -289,3 +289,22 @@ export const cardService = [
 		text: "Penguatan spiritual. Refleksi diri, muhasabah, dan pemaknaan hidup.",
 	},
 ];
+
+export const colabCard = [
+	{
+		icon: "fa-school",
+		header: "Institusi Pendidikan",
+	},
+	{
+		icon: "fa-hospital",
+		header: "Fasilitas Kesehatan",
+	},
+	{
+		icon: "fa-people-line",
+		header: "Komunitas & Organisasi",
+	},
+	{
+		icon: "fa-handshake",
+		header: "Mitra Profrsional",
+	},
+];
