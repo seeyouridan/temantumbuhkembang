@@ -3,15 +3,15 @@ import BackgroundImage2 from "@/assets/images/documentation/ruang-tenang/doc1.jp
 
 import Navbar from "@/component/layout/Navbar";
 import HeroRuangTenang from "@/component/layout/hero/HeroRuangTenang";
-import AboutRuangTenang from "@/component/layout/section/AboutRuangTenang";
-import Background from "@/component/layout/section/Background";
-import OurBelieve from "@/component/layout/section/OurBelieve";
-import OurProgram from "@/component/layout/section/OurProgram";
-import OurService from "@/component/layout/section/OurService";
-import FounderRuangTenang from "@/component/layout/section/FounderRuangTenang";
-import ColabSection from "@/component/layout/section/ColabSection";
+import AboutRuangTenang from "@/component/layout/section/ruangtenang-section/AboutRuangTenang";
+import Background from "@/component/layout/section/ruangtenang-section/Background";
+import OurBelieve from "@/component/layout/section/ruangtenang-section/OurBelieve";
+import OurProgram from "@/component/layout/section/ruangtenang-section/OurProgram";
+import OurService from "@/component/layout/section/ruangtenang-section/OurService";
+import FounderRuangTenang from "@/component/layout/section/ruangtenang-section/FounderRuangTenang";
+import ColabSection from "@/component/layout/section/ruangtenang-section/ColabSection";
 import CtaRuangTenang from "@/component/layout/cta/CtaRuangTenang";
-import GalleryRuangTenang from "@/component/layout/section/GalleryRuangTenang";
+import GalleryRuangTenang from "@/component/layout/section/ruangtenang-section/GalleryRuangTenang";
 import Footer from "@/component/layout/Footer";
 
 function RuangTenang() {

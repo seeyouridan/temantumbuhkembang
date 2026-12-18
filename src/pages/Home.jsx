@@ -2,10 +2,10 @@ import BackgroundImage from "@/assets/images/stock-img/img1.jpg";
 
 import Navbar from "@/component/layout/Navbar";
 import HeroLanding from "@/component/layout/hero/HeroLanding";
-import SectionLanding from "@/component/layout/section/AboutLanding";
-import CommunityLanding from "@/component/layout/section/CommunityLanding";
-import GalleryLanding from "@/component/layout/section/GalleryLanding";
-import FaqLanding from "@/component/layout/section/FaqLanding";
+import SectionLanding from "@/component/layout/section/landing-section/AboutLanding";
+import CommunityLanding from "@/component/layout/section/landing-section/CommunityLanding";
+import GalleryLanding from "@/component/layout/section/landing-section/GalleryLanding";
+import FaqLanding from "@/component/layout/section/landing-section/FaqLanding";
 import Footer from "@/component/layout/Footer";
 
 function Home() {
