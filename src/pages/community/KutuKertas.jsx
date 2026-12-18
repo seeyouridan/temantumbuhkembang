@@ -2,6 +2,8 @@ import Navbar from "@/component/layout/Navbar";
 import HeroKutuKertas from "@/component/layout/hero/HeroKutuKertas";
 import AboutSection from "@/component/layout/section/kutukertas-section/AboutSection";
 import FounderSection from "@/component/layout/section/kutukertas-section/FounderSection";
+import OurInitiatif from "@/component/layout/section/kutukertas-section/OurInitiatif";
+import OurActivity from "@/component/layout/section/kutukertas-section/OurActivity";
 import Footer from "@/component/layout/Footer";
 
 function KutuKertas() {
@@ -25,6 +27,13 @@ function KutuKertas() {
 				<section className="min-h-svh flex items-center">
 					<div className="w-full px-[15%]">
 						<FounderSection />
+					</div>
+				</section>
+
+				<section className="flex items-center bg-[#2c56a8]">
+					<div className="w-full px-[15%]">
+						<OurInitiatif />
+						<OurActivity />
 					</div>
 				</section>
 

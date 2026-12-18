@@ -351,3 +351,21 @@ export const cardsName = [
 		text: "Rumah bagi tempat kita belajar menikmati setiap cerita secara perlahan.",
 	},
 ];
+
+export const pillars = [
+	{
+		icon: "fa-book-open",
+		title: "Reading",
+		text: "Menikmati cerita tanpa tuntutan.",
+	},
+	{
+		icon: "fa-share-nodes",
+		title: "Sharing",
+		text: "Berbagi pikiran tanpa penghakiman.",
+	},
+	{
+		icon: "fa-people-carry-box",
+		title: "Healing",
+		text: "Merawat diri dengan pendampingan yang sesuai.",
+	},
+];

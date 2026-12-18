@@ -8,6 +8,8 @@ import Galeri from "@/pages/gallery/Gallery";
 import RuangTenang from "@/pages/community/RuangTenang";
 import KutuKertas from "@/pages/community/KutuKertas";
 
+import DetailAktivitas from "@/component/layout/section/kutukertas-section/ActivitySection";
+
 import NotFound from "@/pages/404";
 
 import useScrollToTop from "@/hooks/useScrollToTop";
@@ -30,6 +32,8 @@ function App() {
 				{/* community page */}
 				<Route path="inisiatif/ruang-tenang" element={<RuangTenang />} />
 				<Route path="inisiatif/kutu-kertas" element={<KutuKertas />} />
+
+				<Route path="kutukertas/detail-kegiatan/silent-reading" element={<DetailAktivitas />} />
 
 				{/* 404 */}
 				<Route path="*" element={<NotFound />} />
