@@ -331,7 +331,7 @@ export const linksCta = [
 ];
 
 export const documentation = [
-	{ src: "/src/assets/images/documentation/ruang-tenang/doc24.jpeg" },
+	{ src: "/src/assets/images/documentation/ruang-tenang/doc37.jpeg" },
 	{ src: "/src/assets/images/documentation/ruang-tenang/doc21.jpeg" },
 	{ src: "/src/assets/images/documentation/ruang-tenang/doc19.jpeg" },
 	{ src: "/src/assets/images/documentation/ruang-tenang/doc25.jpeg" },
