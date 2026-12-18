@@ -338,3 +338,16 @@ export const documentation = [
 	{ src: "/src/assets/images/documentation/ruang-tenang/doc17.jpeg" },
 	{ src: "/src/assets/images/documentation/ruang-tenang/doc11.jpeg" },
 ];
+
+export const cardsName = [
+	{
+		icon: "fa-bug",
+		title: "KUTU",
+		text: "Rasa ingin tahu yang terus bergerak, menjelajahi dunia melalui setiap cerita.",
+	},
+	{
+		icon: "fa-note-sticky",
+		title: "KERTAS",
+		text: "Rumah bagi tempat kita belajar menikmati setiap cerita secara perlahan.",
+	},
+];

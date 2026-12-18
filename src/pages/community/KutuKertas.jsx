@@ -1,5 +1,6 @@
 import Navbar from "@/component/layout/Navbar";
 import HeroKutuKertas from "@/component/layout/hero/HeroKutuKertas";
+import AboutSection from "@/component/layout/section/kutukertas-section/AboutSection";
 import Footer from "@/component/layout/Footer";
 
 function KutuKertas() {
@@ -11,6 +12,12 @@ function KutuKertas() {
 				<section className="min-h-svh flex items-center">
 					<div className="w-full px-[15%]">
 						<HeroKutuKertas />
+					</div>
+				</section>
+
+				<section className="min-h-svh flex items-center bg-[#2c56a8]">
+					<div className="w-full px-[15%]">
+						<AboutSection />
 					</div>
 				</section>
 
