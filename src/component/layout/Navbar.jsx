@@ -26,7 +26,7 @@ function Navbar() {
 					<NavItem />
 
 					<a
-						href="/#hubungi-kami"
+						href="#hubungi-kami"
 						className="btn text-[#ededed] p-1 lg:p-3 rounded-3xl lg:text-[16px] text-xs"
 					>
 						Hubungi Kami{" "}
