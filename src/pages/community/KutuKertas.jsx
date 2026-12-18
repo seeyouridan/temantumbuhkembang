@@ -4,6 +4,7 @@ import AboutSection from "@/component/layout/section/kutukertas-section/AboutSec
 import FounderSection from "@/component/layout/section/kutukertas-section/FounderSection";
 import OurInitiatif from "@/component/layout/section/kutukertas-section/OurInitiatif";
 import OurActivity from "@/component/layout/section/kutukertas-section/OurActivity";
+import GallerySection from "@/component/layout/section/kutukertas-section/GallerySection";
 import Footer from "@/component/layout/Footer";
 
 function KutuKertas() {
@@ -34,6 +35,12 @@ function KutuKertas() {
 					<div className="w-full px-[15%]">
 						<OurInitiatif />
 						<OurActivity />
+					</div>
+				</section>
+
+				<section className="min-h-svh flex items-center">
+					<div className="w-full px-[15%]">
+						<GallerySection />
 					</div>
 				</section>
 

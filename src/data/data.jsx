@@ -369,3 +369,13 @@ export const pillars = [
 		text: "Merawat diri dengan pendampingan yang sesuai.",
 	},
 ];
+
+export const fotoKegiatan = [
+	{ src: "/src/assets/images/documentation/kutu-kertas/doc1.jpeg" },
+	{ src: "/src/assets/images/documentation/kutu-kertas/doc4.jpeg" },
+	{ src: "/src/assets/images/documentation/kutu-kertas/doc8.jpeg" },
+	{ src: "/src/assets/images/documentation/kutu-kertas/doc9.jpeg" },
+	{ src: "/src/assets/images/documentation/kutu-kertas/doc13.jpeg" },
+	{ src: "/src/assets/images/documentation/kutu-kertas/doc19.jpeg" },
+	{ src: "/src/assets/images/documentation/kutu-kertas/doc20.jpeg" },
+];
