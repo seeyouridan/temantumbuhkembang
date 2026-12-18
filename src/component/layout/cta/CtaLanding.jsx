@@ -1,4 +1,4 @@
-import Modal from "@/component/ui/Modal";
+import Modal from "@/component/ui/modal/Modal";
 
 function CtaLanding() {
 	return (

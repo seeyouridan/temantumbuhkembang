@@ -1,4 +1,4 @@
-import CardColab from "@/component/ui/CardColab";
+import CardColab from "@/component/ui/card/CardColab";
 
 function ColabSection() {
 	return (

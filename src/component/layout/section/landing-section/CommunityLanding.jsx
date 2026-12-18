@@ -1,4 +1,4 @@
-import CardCommunity from "@/component/ui/CardCommunity";
+import CardCommunity from "@/component/ui/card/CardCommunity";
 
 function CommunityLanding() {
 	return (

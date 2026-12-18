@@ -1,6 +1,6 @@
 import { founders } from "@/data/data";
 
-import FounderCard from "@/component/ui/FounderCard";
+import FounderCard from "@/component/ui/card/FounderCard";
 
 function FounderAbout() {
 	return (

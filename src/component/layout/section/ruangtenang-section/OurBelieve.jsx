@@ -1,4 +1,4 @@
-import CardOurBelieve from "@/component/ui/CardOurBelieve";
+import CardOurBelieve from "@/component/ui/card/CardOurBelieve";
 
 function OurBelieve() {
 	return (

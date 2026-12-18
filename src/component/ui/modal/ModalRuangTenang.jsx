@@ -1,4 +1,4 @@
-import LinkCta from "./LinkCta";
+import LinkCta from "@/component/ui/LinkCta";
 
 function ModalRuangTenang() {
 	return (

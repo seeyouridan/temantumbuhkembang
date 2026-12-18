@@ -1,4 +1,4 @@
-import CardBackground from "@/component/ui/CardBackground";
+import CardBackground from "@/component/ui/card/CardBackground";
 import StackImg from "@/component/ui/StackImg";
 
 function Background() {

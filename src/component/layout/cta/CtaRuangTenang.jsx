@@ -1,5 +1,5 @@
 import ctaBg from "@/assets/images/stock-img/img11.jpg";
-import ModalRuangTenang from "@/component/ui/ModalRuangTenang";
+import ModalRuangTenang from "@/component/ui/modal/ModalRuangTenang";
 
 function CtaRuangTenang() {
 	return (

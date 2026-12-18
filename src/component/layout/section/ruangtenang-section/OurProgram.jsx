@@ -1,4 +1,4 @@
-import CardProgram from "@/component/ui/CardProgram";
+import CardProgram from "@/component/ui/card/CardProgram";
 
 function OurProgram() {
 	return (

@@ -1,4 +1,4 @@
-import CardDuty from "@/component/ui/CardDuty";
+import CardDuty from "@/component/ui/card/CardDuty";
 
 function OurDuty() {
 	return (

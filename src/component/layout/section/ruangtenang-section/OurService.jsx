@@ -1,4 +1,4 @@
-import CardService from "@/component/ui/CardService";
+import CardService from "@/component/ui/card/CardService";
 import MethodList from "@/component/ui/MethodList";
 
 function OurService() {
