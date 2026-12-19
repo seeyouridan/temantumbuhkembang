@@ -22,7 +22,9 @@ function CtaKutuKertas() {
 
 				<div className="relative z-10 flex justify-between w-full">
 					<div className="flex flex-col gap-1 max-w-xl">
-						<p className="text-[14px] text-[#ededed]/60">MARI TETAP TERHUBUNG</p>
+						<p className="text-[14px] text-[#ededed]/60">
+							MARI TETAP TERHUBUNG
+						</p>
 						<h3 className="font-[montserratalter] text-[24px] text-[#ededed]">
 							Jangan Lewatkan Cerita Berikutnya
 						</h3>
@@ -37,20 +39,18 @@ function CtaKutuKertas() {
 
 						{linkSosmed.map((items, index) => {
 							return (
-								<>
-									<div key={index}>
-										<a
-											href={items.href}
-											target="_blank"
-											rel="noopener noreferrer"
-											className="h-12 w-12 bg-[#f8f4e9] flex justify-center items-center rounded-full duration-300 ease-in-out hover:bg-[#f8f4e9]/80"
-										>
-											<i
-												className={`fa-brands ${items.icon} text-[#2c56a8] text-2xl`}
-											></i>
-										</a>
-									</div>
-								</>
+								<div key={index}>
+									<a
+										href={items.href}
+										target="_blank"
+										rel="noopener noreferrer"
+										className="h-12 w-12 bg-[#f8f4e9] flex justify-center items-center rounded-full duration-300 ease-in-out hover:bg-[#f8f4e9]/80"
+									>
+										<i
+											className={`fa-brands ${items.icon} text-[#2c56a8] text-2xl`}
+										></i>
+									</a>
+								</div>
 							);
 						})}
 					</div>
