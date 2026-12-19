@@ -379,3 +379,14 @@ export const fotoKegiatan = [
 	{ src: "/src/assets/images/documentation/kutu-kertas/doc19.jpeg" },
 	{ src: "/src/assets/images/documentation/kutu-kertas/doc20.jpeg" },
 ];
+
+export const linkSosmed = [
+	{
+		href: "https://www.instagram.com/k_kutukertas/",
+		icon: "fa-instagram",
+	},
+	{
+		href: "https://whatsapp.com/channel/0029Vb9iPoy2phHVuSJxYI1Z",
+		icon: "fa-whatsapp",
+	},
+];

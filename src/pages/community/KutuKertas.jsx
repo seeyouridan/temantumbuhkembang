@@ -6,6 +6,7 @@ import OurInitiatif from "@/component/layout/section/kutukertas-section/OurIniti
 import OurActivity from "@/component/layout/section/kutukertas-section/OurActivity";
 import GallerySection from "@/component/layout/section/kutukertas-section/GallerySection";
 import Article from "@/component/layout/section/kutukertas-section/ArticleSection";
+import CtaKutuKertas from "@/component/layout/cta/CtaKutuKertas";
 import Footer from "@/component/layout/Footer";
 
 function KutuKertas() {
@@ -43,6 +44,12 @@ function KutuKertas() {
 					<div className="w-full px-[15%]">
 						<GallerySection />
 						<Article />
+					</div>
+				</section>
+
+				<section className="pb-20 flex items-center">
+					<div className="w-full px-[8%]">
+						<CtaKutuKertas />
 					</div>
 				</section>
 
