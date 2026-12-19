@@ -5,7 +5,7 @@ import PhotoCarousel from "@/component/ui/PhotoCarousel";
 
 function GallerySection() {
 	return (
-		<div className="flex flex-col items-center gap-10">
+		<div className="py-20 flex flex-col items-center gap-10">
 			<div className="flex flex-col items-center gap-3 text-center">
 				<span className="text-[#121212]/60">
 					MOMEN-MOMEN KECIL, CERITA YANG BESAR
