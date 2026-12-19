@@ -9,6 +9,7 @@ import RuangTenang from "@/pages/community/RuangTenang";
 import KutuKertas from "@/pages/community/KutuKertas";
 
 import DetailAktivitas from "@/component/layout/section/kutukertas-section/ActivitySection";
+import Artikel from "@/component/layout/section/kutukertas-section/Journal";
 
 import NotFound from "@/pages/404";
 
@@ -34,6 +35,7 @@ function App() {
 				<Route path="inisiatif/kutu-kertas" element={<KutuKertas />} />
 
 				<Route path="kutukertas/detail-kegiatan/silent-reading" element={<DetailAktivitas />} />
+				<Route path="kutukertas/artikel" element={<Artikel />} />
 
 				{/* 404 */}
 				<Route path="*" element={<NotFound />} />
