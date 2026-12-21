@@ -8,7 +8,7 @@ import Galeri from "@/pages/gallery/Gallery";
 import RuangTenang from "@/pages/community/RuangTenang";
 import KutuKertas from "@/pages/community/KutuKertas";
 
-import DetailAktivitas from "@/component/layout/section/kutukertas-section/ActivitySection";
+import DetailAktivitas from "@/pages/community/kutukertas-pages/ActivitySection";
 import Artikel from "@/component/layout/section/kutukertas-section/Journal";
 
 import NotFound from "@/pages/404";
