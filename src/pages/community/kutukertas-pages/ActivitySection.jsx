@@ -5,6 +5,7 @@ import Navbar from "@/component/layout/Navbar";
 import HeroActivity from "@/component/layout/hero/HeroActivity";
 import About from "@/component/layout/section/activity-section/About";
 import Philosophy from "@/component/layout/section/activity-section/Philosophy";
+import Documentation from "@/component/layout/section/activity-section/Documentation";
 
 function ActivitySection() {
 	return (
@@ -45,7 +46,9 @@ function ActivitySection() {
 				</section>
 
 				<section className="min-h-svh flex items-center">
-					<div className="w-full px-[15%]">{/* <Documentation /> */}</div>
+					<div className="w-full px-[15%]">
+						<Documentation />
+					</div>
 				</section>
 			</main>
 		</>
