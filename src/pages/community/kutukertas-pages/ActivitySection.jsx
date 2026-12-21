@@ -6,6 +6,7 @@ import HeroActivity from "@/component/layout/hero/HeroActivity";
 import About from "@/component/layout/section/activity-section/About";
 import Philosophy from "@/component/layout/section/activity-section/Philosophy";
 import Documentation from "@/component/layout/section/activity-section/Documentation";
+import Footer from "@/component/layout/Footer";
 
 function ActivitySection() {
 	return (
@@ -50,6 +51,10 @@ function ActivitySection() {
 						<Documentation />
 					</div>
 				</section>
+
+				<div className="w-full">
+					<Footer />
+				</div>
 			</main>
 		</>
 	);
