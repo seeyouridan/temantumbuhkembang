@@ -390,3 +390,18 @@ export const linkSosmed = [
 		icon: "fa-whatsapp",
 	},
 ];
+
+export const pillarActivities = [
+	{
+		title: "Reading",
+		text: "Tidak ada kasta dalam buku! Ingin membaca novel tebal, komik lucu, buku resep makanan, sampai buku yang belum selesai dibaca selama satu tahun, semua boleh ikut. Kita merayap bersama diantara cerita tanpa terburu-buru serta menikmati setiap detiknya.",
+	},
+	{
+		title: "Sharing",
+		text: "Tempat tumpah rupa rasa! Dari yang ingin berdiskusi plot twist yang membuat emosi memuncak, curahan hati karakter favorit, hingga sekedar menyimak cerita kawan kutu lainnya. Disini, tidak ada yang merasa paling pintar atau paling tahu, hanya ada telinga yang siap untuk mendengarkan",
+	},
+	{
+		title: "Healing",
+		text: "Tempat paling aman untuk merilis overthinking, menyembuhkan luka-luka kecil, dan merawat kesehatan mental tanpa takut dihakimi. Jangan memendam sendiri terlalu lama, kita rangkul bersama-sama.",
+	},
+];
