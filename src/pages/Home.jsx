@@ -22,19 +22,19 @@ function Home() {
 						}}
 					/>
 
-					<div className="relative z-10 w-full px-[15%]">
+					<div className="relative z-10 w-full md:px-[15%] px-[6%]">
 						<HeroLanding />
 					</div>
 				</section>
 
 				<section className="min-h-svh flex bg-[#121212]">
-					<div className="-translate-y-20 px-[8%]">
+					<div className="-translate-y-20 md:px-[8%] px-[6%]">
 						<SectionLanding />
 					</div>
 				</section>
 
 				<section className="min-h-svh flex items-center">
-					<div className="w-full px-[15%]">
+					<div className="w-full md:px-[15%] px-[6%]">
 						<CommunityLanding />
 						<GalleryLanding />
 						<FaqLanding />

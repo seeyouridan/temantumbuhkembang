@@ -7,11 +7,11 @@ import Logo from "@/assets/images/logo/logo-temantumbuhkembang.png";
 function Footer() {
 	return (
 		<>
-			<div className="px-[15%] w-full" id="hubungi-kami">
+			<div className="lg:px-[15%] md:px-[8%] px-[6%] w-full" id="hubungi-kami">
 				<CtaLanding />
 			</div>
 
-			<footer className="footer sm:footer-horizontal bg-[#121212] text-[#ededed] p-10 pt-40 px-[15%]">
+			<footer className="footer sm:footer-horizontal bg-[#121212] text-[#ededed] p-10 pt-40 md:px-[15%] px-[6%]">
 				<aside>
 					<div className="flex flex-row gap-4 items-center">
 						<img src={Logo} alt="Logo" height={50} width={50} />
@@ -42,6 +42,7 @@ function Footer() {
 						Galeri
 					</Link>
 				</nav>
+
 				<nav>
 					<h6 className="footer-title">Inisiatif</h6>
 					<Link to="/inisiatif/ruang-tenang" className="link link-hover">
@@ -51,6 +52,7 @@ function Footer() {
 						Kutu Kertas
 					</Link>
 				</nav>
+				
 				<nav>
 					<h6 className="footer-title">Temui Kami</h6>
 					<a
@@ -68,7 +70,9 @@ function Footer() {
 			</footer>
 
 			<div className="p-4 text-center border-t-2 border-[#ededed] text-[#ededed]/50 text-sm bg-[#121212]">
-				COPYRIGHT &#169; TEMAN TUMBUH KEMBANG, 2026
+				<p className="md:text-[16px] text-[12px]">
+					COPYRIGHT &#169; TEMAN TUMBUH KEMBANG, 2026
+				</p>
 			</div>
 		</>
 	);
