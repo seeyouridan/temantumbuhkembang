@@ -10,16 +10,21 @@ function Modal() {
 							</span>
 						</button>
 					</form>
-					<h3 className="font-bold text-lg pb-2">Teman Tumbuh Kembang</h3>
+
+					<h3 className="font-bold lg:text-lg md:text-[16px] text-[14px] pb-2">
+						Teman Tumbuh Kembang
+					</h3>
+
 					<hr />
+
 					<div className="pt-4 text-center flex flex-col gap-4">
-						<span className="text-[#121212]/60 text-[14px]">
+						<span className="text-[#121212]/60 lg:text-[14px] md:text-[12px] text-[10px]">
 							MARI TERHUBUNG
 						</span>
-						<h1 className="heading text-2xl">
+						<h1 className="heading lg:text-2xl md:text-xl text-[18px]">
 							Bertumbuh Lebih Bermakna Bersama
 						</h1>
-						<p className="text-[#121212] text-[16px]">
+						<p className="text-[#121212] md:text-[16px] text-[14px]">
 							Punya cerita, ingin berkolaborasi, atau sekadar ingin mengenal
 							kami lebih dekat? Kami senang mendengar dari kamu.
 						</p>
@@ -31,7 +36,7 @@ function Modal() {
 							}}
 						>
 							<div className="text-left pb-2">
-								<h1>
+								<h1 className="md:text-[16px] text-[12px]">
 									<b>Temui kami di media sosial</b>
 								</h1>
 							</div>
@@ -41,20 +46,22 @@ function Modal() {
 								className="group relative block w-full overflow-hidden rounded-xl"
 								target="_blank"
 							>
-								<div className="absolute inset-0 bg-[linear-gradient(100deg,#b96520,#bd9225)] opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
+								<div className="absolute inset-0 bg-[linear-gradient(100deg,#b96520,#bd9225)] md:opacity-0 opacity-100 transition-opacity duration-200 group-hover:opacity-100" />
 
-								<div className="relative z-10 flex flex-row items-center gap-4 p-2">
-									<div className="bg-[#f8f4e9] p-2 text-[#121212] rounded-xl w-15 h-15">
+								<div className="relative z-10 flex flex-row items-center md:gap-4 gap-2 p-2">
+									<div className="bg-[#f8f4e9] p-2 text-[#121212] rounded-xl w-15 h-15 md:flex hidden">
 										<div className="flex h-full w-full items-center">
 											<i className="fa-brands fa-instagram text-4xl"></i>
 										</div>
 									</div>
 
 									<div className="flex flex-col justify-center text-left">
-										<p>
+										<p className="md:text-[16px] text-[14px]">
 											<b>Instagram</b>
 										</p>
-										<p>@temantumbuh_kembang</p>
+										<p className="md:text-[16px] text-[12px]">
+											@temantumbuh_kembang
+										</p>
 									</div>
 
 									<div className="ml-auto p-4">
@@ -64,7 +71,7 @@ function Modal() {
 							</a>
 						</div>
 
-						<small className="text-[#121212]/60">
+						<small className="text-[#121212]/60 md:text-[12px] text-[9px]">
 							Teman Tumbuh Kembang · Ruang untuk bertumbuh bersama.
 						</small>
 					</div>
