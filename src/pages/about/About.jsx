@@ -28,13 +28,13 @@ function About() {
 						className="pointer-events-none absolute inset-x-0 top-0 h-[20%] bg-linear-to-b from-[#121212] via-[#121212]/70 to-transparent"
 					/>
 
-					<div className="relative z-10 w-full px-[15%]">
+					<div className="relative z-10 w-full md:px-[15%] px-[6%]">
 						<HeroAbout />
 					</div>
 				</section>
 
 				<section className="min-h-svh flex items-center">
-					<div className="w-full px-[15%]">
+					<div className="w-full md:px-[15%] px-[6%]">
 						<StoryAbout />
 					</div>
 				</section>
@@ -42,13 +42,13 @@ function About() {
 				<StoryTimeline />
 
 				<section className="min-h-svh flex items-center" id="pendiri">
-					<div className="w-full px-[15%]">
+					<div className="w-full md:px-[15%] px-[6%]">
 						<FounderAbout />
 					</div>
 				</section>
 
 				<section className="min-h-svh flex items-center">
-					<div className="px-[8%]">
+					<div className="md:px-[8%] px-[6%]">
 						<OurDuty />
 					</div>
 				</section>

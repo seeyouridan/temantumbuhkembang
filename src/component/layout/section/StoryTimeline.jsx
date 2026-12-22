@@ -17,9 +17,13 @@ function StoryTimeline() {
 		>
 			<div className="mb-10 px-6 sm:mb-12 sm:px-10 lg:px-[15%]">
 				<div className="flex flex-col gap-4 text-left">
-					<span className="text-[#121212]/60">PERJALANAN KAMI</span>
+					<span className="text-[#121212]/60 lg:text-[16px] md:text-[14px] text-[12px]">
+						PERJALANAN KAMI
+					</span>
 
-					<h1 className="heading">Sebuah Perjalanan Tumbuh Bersama</h1>
+					<h1 className="heading lg:text-[32px] md:text-[24px] text-[20px]">
+						Sebuah Perjalanan Tumbuh Bersama
+					</h1>
 				</div>
 			</div>
 

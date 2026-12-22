@@ -5,10 +5,14 @@ import FounderCard from "@/component/ui/card/FounderCard";
 function FounderAbout() {
 	return (
 		<>
-			<div className="py-20 flex flex-col gap-8">
+			<div className="md:py-20 py-10 flex flex-col gap-8">
 				<div className="text-center flex flex-col gap-4">
-					<span className="text-[#121212]/60">ORANG DIBALIK TEMAN TUMBUH KEMBANG</span>
-					<h1 className="heading">Kenali Para Pendiri Kami</h1>
+					<span className="text-[#121212]/60 lg:text-[16px] md:text-[14px] text-[12px]">
+						ORANG DIBALIK TEMAN TUMBUH KEMBANG
+					</span>
+					<h1 className="heading lg:text-[32px] md:text-[24px] text-[20px]">
+						Kenali Para Pendiri Kami
+					</h1>
 				</div>
 			</div>
 

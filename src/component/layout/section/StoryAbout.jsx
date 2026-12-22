@@ -5,27 +5,43 @@ import img3 from "@/assets/images/documentation/kutu-kertas/doc2.jpeg";
 function StoryAbout() {
 	return (
 		<>
-			<div id="our-story" className="flex flex-row gap-10 h-62.5 translate-y-[-50%] justify-center">
-				<div className="basis-173.5 border-[3px] border-[#121212] h-full">
-					<img src={img1} alt="grow" className="h-full w-full object-[10%_40%] object-cover" />
+			<div
+				id="our-story"
+				className="flex md:flex-row flex-col md:gap-10 gap-0 lg:h-62.5 md:h-54 h-40 lg:translate-y-[-50%] md:translate-y-[-70%] translate-y-[-52%] justify-center"
+			>
+				<div className="basis-173.5 md:border-[3px] border-0 border-[#121212] h-full">
+					<img
+						src={img1}
+						alt="grow"
+						className="h-full w-full object-[10%_40%] object-cover"
+					/>
 				</div>
+
 				<div className="basis-62.5 border-[5px] border-[#121212] h-full bg-[#f8f4e9] p-4">
 					<div className="text-left flex flex-col">
-						<span className="text-[#121212]/60">DIDIRIKAN</span>
-						<h1 className="heading text-[60px]">2021</h1>
-						<p className="text-[#121212] text-[20px]">
+						<span className="text-[#121212]/60 lg:text-[16px] md:text-[14px] text-[12px]">
+							DIDIRIKAN
+						</span>
+						<h1 className="heading lg:text-[60px] md:text-[42px] text-[32px]">
+							2021
+						</h1>
+						<p className="text-[#121212] lg:text-[20px] text-[16px]">
 							Sebuah perjalanan yang terus berkembang.
 						</p>
 					</div>
 				</div>
 			</div>
 
-			<div className="grid grid-flow-col grid-rows-2 gap-24">
+			<div className="grid grid-flow-col grid-rows-2 lg:gap-24 gap-0 md:pt-0 pt-20">
 				<div className="row-span-2">
-					<div className="text-left flex flex-col gap-4">
-						<span className="text-[#121212]/60">KISAH KAMI</span>
-						<h1 className="heading">Kisah Dibalik Teman Tumbuh Kembang</h1>
-						<p className="text-[#121212] text-[20px] text-justify">
+					<div className="text-left flex flex-col md:gap-4 gap-2">
+						<span className="text-[#121212]/60 md:text-[16px] text-[12px]">
+							KISAH KAMI
+						</span>
+						<h1 className="heading md:text-[32px] text-[20px]">
+							Kisah Dibalik Teman Tumbuh Kembang
+						</h1>
+						<p className="text-[#121212] md:text-[20px] text-[16px] text-justify">
 							Teman Tumbuh Kembang berawal dari gagasan sederhana tentang
 							bagaimana sebuah pertemanan dapat menjadi ruang untuk saling
 							berbagi dan berkembang. <br />

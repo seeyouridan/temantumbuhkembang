@@ -100,9 +100,15 @@ function FounderCard({ role, name, quote, handle, image, instagram }) {
 							transitionDelay: open ? "280ms" : "0ms",
 						}}
 					>
-						<span className="leading-none text-[#121212]/60">{role}</span>
-						<h1 className="heading text-2xl">{name}</h1>
-						<p className="flex-1 text-[20px] leading-snug">“{quote}”</p>
+						<span className="leading-none text-[#121212]/60 lg:text-[16px] md:text-[14px] text-[12px]">
+							{role}
+						</span>
+						<h1 className="heading lg:text-2xl md:text-xl text-[18px]">
+							{name}
+						</h1>
+						<p className="flex-1 lg:text-[20px] text-[16px] leading-snug">
+							“{quote}”
+						</p>
 
 						{instagram && (
 							<div className="flex items-center gap-2">
