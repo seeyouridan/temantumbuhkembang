@@ -19,7 +19,7 @@ function Community() {
 						}}
 					/>
 
-					<div className="relative z-10 w-full px-[15%]">
+					<div className="relative z-10 w-full md:px-[15%] px-[6%]">
 						<HeroCommunity />
 					</div>
 				</section>
