@@ -21,6 +21,10 @@ function Home() {
 							backgroundImage: `url(${BackgroundImage})`,
 						}}
 					/>
+					<div
+						aria-hidden="true"
+						className="pointer-events-none absolute inset-x-0 bottom-0 h-[20%] bg-linear-to-t from-[#121212] via-[#121212]/70 to-transparent"
+					/>
 
 					<div className="relative z-10 w-full md:px-[15%] px-[6%]">
 						<HeroLanding />
