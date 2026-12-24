@@ -1,3 +1,10 @@
+const images = import.meta.glob(
+	"/src/assets/images/**/*.{jpg,jpeg,png,webp,svg,JPG,JPEG,PNG}",
+	{ eager: true, import: "default" },
+);
+
+const img = (path) => images[`/src/assets/images/${path}`];
+
 export const timelineData = [
 	{
 		year: "2021",
@@ -73,13 +80,13 @@ export const items = [
 
 export const cards = [
 	{
-		img: "src/assets/images/logo/logo-ruangtenang.jpeg",
+		img: img("logo/logo-ruangtenang.jpeg"),
 		header: "Ruang Tenang",
 		text: "Ruang edukasi kesehatan mental bagi orang tua untuk membangun pola asuh yang suportif dan regulasi emosi yang sehat di lingkungan keluarga.",
 		path: "/inisiatif/ruang-tenang",
 	},
 	{
-		img: "src/assets/images/logo/logo-kutukertas.jpg",
+		img: img("logo/logo-kutukertas.jpg"),
 		header: "Kutu Kertas",
 		text: "Gerakan gemar membaca bagi pelajar, sekaligus ruang aman untuk memperluas wawasan dan saling berbagi cerita",
 		path: "/inisiatif/kutu-kertas",
@@ -94,12 +101,12 @@ export const itemsNav = [
 ];
 
 export const photos = [
-	{ src: "src/assets/images/documentation/ruang-tenang/doc19.jpeg" },
-	{ src: "src/assets/images/documentation/ruang-tenang/doc21.jpeg" },
-	{ src: "src/assets/images/documentation/kutu-kertas/doc1.jpeg" },
-	{ src: "src/assets/images/documentation/ruang-tenang/doc11.jpeg" },
-	{ src: "src/assets/images/documentation/kutu-kertas/doc6.jpeg" },
-	{ src: "src/assets/images/documentation/kutu-kertas/doc9.jpeg" },
+	{ src: img("documentation/ruang-tenang/doc19.jpeg") },
+	{ src: img("documentation/ruang-tenang/doc21.jpeg") },
+	{ src: img("documentation/kutu-kertas/doc1.jpeg") },
+	{ src: img("documentation/ruang-tenang/doc11.jpeg") },
+	{ src: img("documentation/kutu-kertas/doc6.jpeg") },
+	{ src: img("documentation/kutu-kertas/doc9.jpeg") },
 ];
 
 export const founders = [
@@ -109,7 +116,7 @@ export const founders = [
 		quote: "Tumbuh itu lebih ringan kalau dijalani bersama.",
 		handle: "@sir_andry",
 		instagram: "https://www.instagram.com/sir_andry",
-		image: "src/assets/images/profile-1.jpg",
+		image: img("profile-1.jpg"),
 	},
 	{
 		role: "Co-Founder",
@@ -117,7 +124,7 @@ export const founders = [
 		quote: "Ruang kecil yang aman bisa menjadi awal hal besar.",
 		handle: "@yayu_purnamasari_nw",
 		instagram: "https://www.instagram.com/yayu_purnamasari_nw/",
-		image: "src/assets/images/profile-2.jpeg",
+		image: img("profile-2.jpeg"),
 	},
 ];
 
@@ -161,15 +168,15 @@ export const iconCard = [
 
 export const imgStack = [
 	{
-		src: "/src/assets/images/documentation/ruang-tenang/doc23.jpeg",
+		src: img("documentation/ruang-tenang/doc23.jpeg"),
 		alt: "Gambar 1",
 	},
 	{
-		src: "/src/assets/images/documentation/ruang-tenang/doc6.jpeg",
+		src: img("documentation/ruang-tenang/doc6.jpeg"),
 		alt: "Gambar 2",
 	},
 	{
-		src: "/src/assets/images/documentation/ruang-tenang/doc16.jpeg",
+		src: img("documentation/ruang-tenang/doc16.jpeg"),
 		alt: "Gambar 3",
 	},
 ];
@@ -331,12 +338,12 @@ export const linksCta = [
 ];
 
 export const documentation = [
-	{ src: "/src/assets/images/documentation/ruang-tenang/doc37.jpeg" },
-	{ src: "/src/assets/images/documentation/ruang-tenang/doc21.jpeg" },
-	{ src: "/src/assets/images/documentation/ruang-tenang/doc19.jpeg" },
-	{ src: "/src/assets/images/documentation/ruang-tenang/doc25.jpeg" },
-	{ src: "/src/assets/images/documentation/ruang-tenang/doc17.jpeg" },
-	{ src: "/src/assets/images/documentation/ruang-tenang/doc11.jpeg" },
+	{ src: img("documentation/ruang-tenang/doc37.jpeg") },
+	{ src: img("documentation/ruang-tenang/doc21.jpeg") },
+	{ src: img("documentation/ruang-tenang/doc19.jpeg") },
+	{ src: img("documentation/ruang-tenang/doc25.jpeg") },
+	{ src: img("documentation/ruang-tenang/doc17.jpeg") },
+	{ src: img("documentation/ruang-tenang/doc11.jpeg") },
 ];
 
 export const cardsName = [
@@ -371,13 +378,13 @@ export const pillars = [
 ];
 
 export const fotoKegiatan = [
-	{ src: "/src/assets/images/documentation/kutu-kertas/doc1.jpeg" },
-	{ src: "/src/assets/images/documentation/kutu-kertas/doc4.jpeg" },
-	{ src: "/src/assets/images/documentation/kutu-kertas/doc8.jpeg" },
-	{ src: "/src/assets/images/documentation/kutu-kertas/doc9.jpeg" },
-	{ src: "/src/assets/images/documentation/kutu-kertas/doc13.jpeg" },
-	{ src: "/src/assets/images/documentation/kutu-kertas/doc19.jpeg" },
-	{ src: "/src/assets/images/documentation/kutu-kertas/doc20.jpeg" },
+	{ src: img("documentation/kutu-kertas/doc1.jpeg") },
+	{ src: img("documentation/kutu-kertas/doc4.jpeg") },
+	{ src: img("documentation/kutu-kertas/doc8.jpeg") },
+	{ src: img("documentation/kutu-kertas/doc9.jpeg") },
+	{ src: img("documentation/kutu-kertas/doc13.jpeg") },
+	{ src: img("documentation/kutu-kertas/doc19.jpeg") },
+	{ src: img("documentation/kutu-kertas/doc20.jpeg") },
 ];
 
 export const linkSosmed = [
