@@ -7,7 +7,7 @@ function HeroKutuKertas() {
 		<>
 			<div className="py-20 flex flex-col items-center">
 				<div className="text-center">
-					<figure className="w-194.25 h-117.5 overflow-hidden">
+					<figure className="md:w-194.25 w-100 md:h-117.5 h-80 overflow-hidden">
 						<img
 							src={logoImg}
 							alt="Logo Kutu Kertas"
@@ -15,7 +15,10 @@ function HeroKutuKertas() {
 						/>
 					</figure>
 
-					<a href="#about-kk" className="text-[#121212]/60">
+					<a
+						href="#about-kk"
+						className="text-[#121212]/60 hover:text-[#121212]/20 duration-300"
+					>
 						Kenali Kutu Kertas <br />
 						<i className="fa-solid fa-arrow-down-long"></i>
 					</a>
