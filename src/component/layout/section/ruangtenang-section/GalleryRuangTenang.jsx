@@ -6,11 +6,15 @@ import { documentation } from "@/data/data";
 function GalleryRuangTenang() {
 	return (
 		<>
-			<div className="py-20 flex flex-col gap-8">
-				<div className="text-center flex flex-col gap-4">
-					<span className="text-[#121212]/60">MONEN - MOMEN BERSAMA</span>
-					<h1 className="heading">Setiap Momen, Sebuah Perjalanan Bertumbuh</h1>
-					<p className="text-[#121212] text-[20px]">
+			<div className="md:py-20 py-10 flex flex-col md:gap-8 gap-0">
+				<div className="text-center flex flex-col md:gap-4 gap-2">
+					<span className="text-[#121212]/60 lg:text-[16px] md:text-[14px] text-[12px]">
+						MONEN - MOMEN BERSAMA
+					</span>
+					<h1 className="heading lg:text-[32px] md:text-[24px] text-[20px]">
+						Setiap Momen, Sebuah Perjalanan Bertumbuh
+					</h1>
+					<p className="text-[#121212] lg:text-[20px] md:text-[18px] text-[16px]">
 						Potongan momen dari proses belajar, Merekam langkah dan kebersamaan
 						dalam menghadirkan edukasi, pendampingan, serta ruang belajar yang
 						bermakna bagi masyarakat., dan bertumbuh bersama
@@ -25,10 +29,10 @@ function GalleryRuangTenang() {
 							mask: Rectangle,
 						}))}
 						fade
-						className="mx-auto mt-12 max-w-214"
+						className="mx-auto md:mt-4 lg:mt-12 mt-12 max-w-214"
 					/>
 
-					<div className="pt-20">
+					<div className="lg:pt-20 pt-10">
 						<a
 							href="/galeri-foto"
 							className="btn py-4 px-6 rounded-4xl text-[#ededed]"

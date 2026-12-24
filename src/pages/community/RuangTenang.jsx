@@ -32,20 +32,20 @@ function RuangTenang() {
 						className="pointer-events-none absolute inset-x-0 top-0 h-[20%] bg-linear-to-b from-[#121212] via-[#121212]/70 to-transparent"
 					/>
 
-					<div className="relative z-10 w-full px-[15%]">
+					<div className="relative z-10 w-full md:px-[15%] px-[6%]">
 						<HeroRuangTenang />
 					</div>
 				</section>
 
 				<section className="min-h-svh flex items-center">
-					<div className="w-full px-[15%]">
+					<div className="w-full md:px-[15%] px-[6%]">
 						<AboutRuangTenang />
 						<Background />
 					</div>
 				</section>
 
 				<section className="py-20 flex items-center">
-					<div className="w-full px-[8%]">
+					<div className="w-full md:px-[8%] px-[6%]">
 						<OurBelieve />
 					</div>
 				</section>
@@ -57,32 +57,28 @@ function RuangTenang() {
 							backgroundImage: `url(${BackgroundImage2})`,
 						}}
 					/>
-					<div
-						aria-hidden="true"
-						className="pointer-events-none absolute inset-x-0 top-0 h-[20%] bg-linear-to-b from-[#121212] via-[#121212]/70 to-transparent"
-					/>
 
-					<div className="relative z-10 w-full px-[15%]">
+					<div className="relative z-10 w-full md:px-[15%] px-[6%]">
 						<OurService />
 						<OurProgram />
 					</div>
 				</section>
 
 				<section className="min-h-svh flex items-center">
-					<div className="w-full px-[15%]">
+					<div className="w-full md:px-[15%] px-[6%]">
 						<FounderRuangTenang />
 						<ColabSection />
 					</div>
 				</section>
 
 				<section className="pt-8 pb-20 flex items-center">
-					<div className="w-full px-[8%]">
+					<div className="w-full md:px-[8%] px-[6%]">
 						<CtaRuangTenang />
 					</div>
 				</section>
 
 				<section className="min-h-svh flex items-center">
-					<div className="w-full px-[15%]">
+					<div className="w-full md:px-[15%] px-[6%]">
 						<GalleryRuangTenang />
 					</div>
 				</section>
