@@ -1,7 +1,7 @@
+import { Link } from "react-router-dom";
 import { fotoKegiatan } from "@/data/data";
 
 import PhotoCarousel from "@/component/ui/PhotoCarousel";
-import GalleryLinkButton from "@/component/ui/GalleryLinkButton";
 
 function GallerySection() {
 	return (
@@ -17,9 +17,12 @@ function GallerySection() {
 
 			<PhotoCarousel images={fotoKegiatan} speed={0.35} />
 
-			<GalleryLinkButton category="kutu-kertas">
+			<Link
+				to="/galeri-foto?kategori=kutu-kertas"
+				className="rounded-full bg-[#2c56a8] px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#244a91]"
+			>
 				Lihat Semua Kegiatan
-			</GalleryLinkButton>
+			</Link>
 		</div>
 	);
 }
