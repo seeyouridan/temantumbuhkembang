@@ -1,9 +1,11 @@
 import { useGalleryCategory } from "@/hooks/useGalleryCategory";
 import { useGalleryImages } from "@/hooks/useGalleryImages";
+import { useLightbox } from "@/hooks/useLightbox";
 
 import { CATEGORIES } from "@/lib/gallery/galleryImages";
 import { getSpanClasses } from "@/lib/gallery/galleryLayout";
 
+import Lightbox from "@/component/ui/Lightbox";
 import CategoryFilter from "@/component/ui/CategoryFilter";
 import GalleryImage from "@/component/ui/GalleryImage";
 import LoadMoreButton from "@/component/ui/LoadMoreButton";
@@ -12,6 +14,7 @@ function GallerySection() {
 	const { activeCategory, setCategory } = useGalleryCategory();
 	const { visibleImages, hasMore, loadMore } = useGalleryImages(activeCategory);
 	const spanClasses = getSpanClasses(visibleImages.length);
+	const lightbox = useLightbox(visibleImages.length);
 
 	return (
 		<section className="mx-auto w-full max-w-7xl py-10 lg:py-20">
@@ -34,6 +37,7 @@ function GallerySection() {
 								src={image.src}
 								alt={image.alt}
 								className={spanClasses[index]}
+								onClick={() => lightbox.open(index)}
 							/>
 						))}
 					</div>
@@ -49,6 +53,15 @@ function GallerySection() {
 				<div className="mt-8 flex justify-center">
 					<LoadMoreButton onClick={loadMore} />
 				</div>
+			)}
+
+			{lightbox.index !== null && (
+				<Lightbox
+					image={visibleImages[lightbox.index]}
+					onClose={lightbox.close}
+					onNext={lightbox.next}
+					onPrev={lightbox.prev}
+				/>
 			)}
 		</section>
 	);

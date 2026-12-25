@@ -1,6 +1,10 @@
-function GalleryImage({ src, alt, className = "" }) {
+export default function GalleryImage({ src, alt, className = "", onClick }) {
 	return (
-		<figure className={`overflow-hidden bg-neutral-200 ${className}`}>
+		<button
+			type="button"
+			onClick={onClick}
+			className={`cursor-zoom-in overflow-hidden bg-neutral-200 ${className}`}
+		>
 			<img
 				src={src}
 				alt={alt}
@@ -8,8 +12,6 @@ function GalleryImage({ src, alt, className = "" }) {
 				decoding="async"
 				className="h-full w-full object-cover"
 			/>
-		</figure>
+		</button>
 	);
 }
-
-export default GalleryImage;
