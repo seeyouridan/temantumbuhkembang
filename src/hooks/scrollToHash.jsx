@@ -2,11 +2,11 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 function scrollToHash() {
-	const location = useLocation();
+	const { pathname, hash } = useLocation();
 
 	useEffect(() => {
-		if (location.hash) {
-			const element = document.querySelector(location.hash);
+		if (hash) {
+			const element = document.querySelector(hash);
 
 			if (element) {
 				element.scrollIntoView({
@@ -19,7 +19,7 @@ function scrollToHash() {
 				behavior: "smooth",
 			});
 		}
-	}, [location]);
+	}, [pathname, hash]);
 
 	return null;
 }

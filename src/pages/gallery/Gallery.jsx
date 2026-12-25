@@ -2,6 +2,7 @@ import BackgroundImage from "@/assets/images/documentation/ruang-tenang/doc14.jp
 
 import Navbar from "@/component/layout/Navbar";
 import HeroGallery from "@/component/layout/hero/HeroGallery";
+import GallerySection from "@/component/layout/section/GallerySection";
 import Footer from "@/component/layout/Footer";
 
 function Gallery() {
@@ -24,7 +25,9 @@ function Gallery() {
 				</section>
 
 				<section className="flex items-center">
-					<div className="w-full">{/* <CommunitySection /> */}</div>
+					<div className="w-full md:px-[15%] px-[6%]">
+						<GallerySection />
+					</div>
 				</section>
 
 				<div className="w-full">

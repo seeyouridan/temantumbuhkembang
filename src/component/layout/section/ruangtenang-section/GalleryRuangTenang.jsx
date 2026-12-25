@@ -1,5 +1,6 @@
 import Rectangle from "@/component/svg/rectangle.svg";
 import PhotoGrid from "@/component/ui/PhotoGrid";
+import GalleryLinkButton from "@/component/ui/GalleryLinkButton";
 
 import { documentation } from "@/data/data";
 
@@ -33,12 +34,9 @@ function GalleryRuangTenang() {
 					/>
 
 					<div className="lg:pt-20 pt-10">
-						<a
-							href="/galeri-foto"
-							className="btn py-4 px-6 rounded-4xl text-[#ededed]"
-						>
+						<GalleryLinkButton category="ruang-tenang">
 							Lihat Semua Kegiatan
-						</a>
+						</GalleryLinkButton>
 					</div>
 				</div>
 			</div>
