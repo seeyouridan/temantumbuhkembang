@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export function useLightbox(total) {
+export function useLightBox(total) {
 	const [index, setIndex] = useState(null); // null = tertutup
 
 	return {

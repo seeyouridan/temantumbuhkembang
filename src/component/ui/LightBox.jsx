@@ -3,7 +3,7 @@ import { useEffect, useRef } from "react";
 const buttonClass =
 	"absolute cursor-pointer rounded-full bg-white/15 size-11 text-2xl text-white hover:bg-white/30";
 
-export default function Lightbox({ image, onClose, onNext, onPrev }) {
+export default function LightBox({ image, onClose, onNext, onPrev }) {
 	const dialogRef = useRef(null);
 
 	useEffect(() => {

@@ -1,11 +1,11 @@
 import { useGalleryCategory } from "@/hooks/useGalleryCategory";
 import { useGalleryImages } from "@/hooks/useGalleryImages";
-import { useLightbox } from "@/hooks/useLightbox";
+import { useLightbox } from "@/hooks/useLightBox";
 
 import { CATEGORIES } from "@/lib/gallery/galleryImages";
 import { getSpanClasses } from "@/lib/gallery/galleryLayout";
 
-import Lightbox from "@/component/ui/Lightbox";
+import Lightbox from "@/component/ui/LightBox";
 import CategoryFilter from "@/component/ui/CategoryFilter";
 import GalleryImage from "@/component/ui/GalleryImage";
 import LoadMoreButton from "@/component/ui/LoadMoreButton";
