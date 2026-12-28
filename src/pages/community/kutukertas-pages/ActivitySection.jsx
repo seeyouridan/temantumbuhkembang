@@ -22,13 +22,13 @@ function ActivitySection() {
 						}}
 					/>
 
-					<div className="relative z-10 w-full px-[15%]">
+					<div className="relative z-10 w-full md:px-[15%] px-[6%]">
 						<HeroActivity />
 					</div>
 				</section>
 
 				<section className="min-h-svh flex items-center">
-					<div className="w-full px-[15%]">
+					<div className="w-full md:px-[15%] px-[6%]">
 						<About />
 					</div>
 				</section>
@@ -41,13 +41,13 @@ function ActivitySection() {
 					/>
 					<div className="absolute inset-0 bg-[#2c56a8]/80" />
 
-					<div className="relative z-10 w-full px-[15%]">
+					<div className="relative z-10 w-full md:px-[15%] px-[6%]">
 						<Philosophy />
 					</div>
 				</section>
 
 				<section className="min-h-svh flex items-center">
-					<div className="w-full px-[15%]">
+					<div className="w-full md:px-[15%] px-[6%]">
 						<Documentation />
 					</div>
 				</section>
