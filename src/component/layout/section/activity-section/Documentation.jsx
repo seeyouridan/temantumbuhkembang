@@ -9,13 +9,15 @@ function Documentation() {
 		<>
 			<div className="py-20 items-center">
 				<div className="grid grid-cols-1 items-center gap-20 lg:grid-cols-2">
-					<div className="max-w-100">
-						<div className="text-left flex flex-col gap-4">
-							<span className="text-[#121212]/60">03 - DOKUMENTASI</span>
-							<h1 className="heading-kk text-[#2c56a8]">
+					<div className="md:max-w-full max-w-100 lg:m-0 m-auto lg:text-left text-center">
+						<div className="flex flex-col gap-4 lg:text-left text-center">
+							<span className="text-[#121212]/60 lg:text-[16px] md:text-[14px] text-[12px]">
+								03 - DOKUMENTASI
+							</span>
+							<h1 className="heading-kk text-[#2c56a8] lg:text-[32px] md:text-[24px] text-[20px]">
 								Setiap Pertemuan Memiliki Cerita
 							</h1>
-							<p className="text-[#121212] text-[20px] text-justify">
+							<p className="text-[#121212] lg:text-[20px] md:text-[18px] text-[16px] lg:text-justify text-center">
 								Lihat berbagai momen dan cerita dari kegiatan Kutu Kertas.
 							</p>
 						</div>

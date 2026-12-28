@@ -3,12 +3,12 @@ import { pillarActivities } from "@/data/data";
 function Philosophy() {
 	return (
 		<>
-			<div className="py-20 items-center">
-				<div className="flex flex-col gap-4 text-center">
-					<p className="text-[14px] text-[#ededed]/60">
+			<div className="md:py-20 py-10 items-center">
+				<div className="flex flex-col md:gap-4 gap-2 text-center">
+					<p className="text-[#ededed]/60 lg:text-[16px] md:text-[14px] text-[12px]">
 						02 - HAL YANG KAMI YAKINI
 					</p>
-					<h1 className="heading-kk text-[32px] text-[#ededed]">
+					<h1 className="heading-kk lg:text-[32px] md:text-[24px] text-[20px] text-[#ededed]">
 						Tiga Tumpuan Kegiatan{" "}
 					</h1>
 				</div>
@@ -19,8 +19,12 @@ function Philosophy() {
 							key={index}
 							className="text-[#ededed] sm:last:col-span-2 sm:last:mx-auto sm:last:max-w-[50%]"
 						>
-							<h2 className="text-[40px] heading-kk">{items.title}</h2>
-							<p className="text-[20px] font-[montserratalter-normal]">{items.text}</p>
+							<h2 className="lg:text-[40px] md:text-[32px] text-[24px] heading-kk">
+								{items.title}
+							</h2>
+							<p className="lg:text-[20px] md:text-[18px] text-[16px] font-[montserratalter-normal]">
+								{items.text}
+							</p>
 						</article>
 					))}
 				</div>
