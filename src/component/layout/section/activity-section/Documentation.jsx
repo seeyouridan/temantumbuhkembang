@@ -24,7 +24,7 @@ function Documentation() {
 
 						<div className="mt-8">
 							<Link
-								to="/galeri-foto"
+								to="/galeri-foto?kategori=kutu-kertas"
 								className="rounded-full bg-[#2c56a8] px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#244a91]"
 							>
 								Lihat Dokumentasi{" "}
