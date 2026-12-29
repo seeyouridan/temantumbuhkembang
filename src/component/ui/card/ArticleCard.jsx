@@ -13,7 +13,7 @@ export default function ArticleCard({ artikel }) {
 	return (
 		<Link
 			to={`/kutukertas/artikel/${artikel.slug}`}
-			className="card border border-[#121212] bg-[#f8f4e9] overflow-hidden"
+			className="card border border-[#121212] bg-[#f8f4e9] overflow-hidden hover:-translate-y-2 transition-all duration-300 ease-in-out"
 		>
 			<Foto src={artikel.foto} className="aspect-video" />
 

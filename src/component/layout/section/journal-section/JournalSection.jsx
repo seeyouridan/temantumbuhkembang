@@ -29,7 +29,7 @@ function JournalSection() {
 								key={key}
 								type="button"
 								aria-pressed={kategori === key}
-								className={`cursor-pointer rounded-full border border-[#2c56a8] px-4 py-2 text-sm font-semibold transition-colors hover:brightness-80 duration-300 ease-in-out ${
+								className={`cursor-pointer rounded-full border border-[#2c56a8] px-4 py-2 text-sm font-semibold transition-all hover:brightness-80 duration-300 ease-in-out ${
 									kategori === key
 										? "bg-[#2c56a8] text-[#ededed]"
 										: "bg-[#f8f4e9] text-[#121212]"
@@ -54,7 +54,7 @@ function JournalSection() {
 			{utama && (
 				<Link
 					to={`/kutukertas/artikel/${utama.slug}`}
-					className="card mb-10 overflow-hidden bg-primary/20 md:h-72 md:card-side"
+					className="card mb-10 overflow-hidden bg-primary/20 md:h-72 md:card-side hover:-translate-y-2 transition-all duration-300 ease-in-out"
 				>
 					<Foto src={utama.foto} className="h-52 md:h-full md:w-1/2" />
 					<div className="card-body gap-4 md:w-1/2">
