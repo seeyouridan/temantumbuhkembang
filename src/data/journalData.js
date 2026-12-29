@@ -1,3 +1,14 @@
+const images = import.meta.glob(
+	"/src/assets/images/**/*.{jpg,jpeg,png,webp,svg,JPG,JPEG,PNG}",
+	{ eager: true, import: "default" },
+);
+
+const img = (path) => {
+	const url = images[`/src/assets/images/${path}`];
+	if (!url) console.warn(`Gambar tidak ditemukan: ${path}`);
+	return url;
+};
+
 export const articles = [
 	{
 		path: "/kutukertas/artikel/rekomendasi-bacaan-novel-yang-wajub-masuk-reading-list",
@@ -34,7 +45,7 @@ export const ARTIKEL = [
 			"Sebuah rumah kecil untuk kita yang suka merayap di antara lembaran cerita.",
 		tanggal: "2026-12-18",
 		penulis: "Naraya",
-		foto: "/src/assets/images/stock-img/img8.jpg",
+		foto: img("stock-img/img8.jpg"),
 		paragraf: [
 			"<b>1. Filosofi Kutu Kertas</b>",
 			"Seperti kutu pada umumnya, yang hobi merayap dan hinggap pelan diantara bait cerita, yang membuat kehangatan. Merayap tanpa rasa tahu yang tinggi, memiliki kejutan ditiap lembaran baru. Seperti sebuah “kutu” yang berkembangbiak, berkembang menjadi versi diri yang lebih baik (dan lebih rajin membaca).",
@@ -57,7 +68,7 @@ export const ARTIKEL = [
 			"Lagi butuh asupan bacaan yang unik, seru, tapi tetap bikin hati hangat? Yuk, intip dua rekomendasi buku yang wajib banget masuk reading list kamu!",
 		tanggal: "2026-12-18",
 		penulis: "Naraya",
-		foto: "/src/assets/images/stock-img/img8.jpg",
+		foto: img("stock-img/img8.jpg"),
 		paragraf: [
 			"<b>1. Semua Ikan di Langit</b> - Karya Ziggy Zezsyazeoviennazabrizkie",
 			"Sinopsis nya :",

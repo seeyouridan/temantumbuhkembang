@@ -54,15 +54,15 @@ function JournalSection() {
 			{utama && (
 				<Link
 					to={`/kutukertas/artikel/${utama.slug}`}
-					className="card mb-10 h-72 overflow-hidden bg-primary/20 md:card-side"
+					className="card mb-10 overflow-hidden bg-primary/20 md:h-72 md:card-side"
 				>
-					<Foto src={utama.foto} className="min-h-52 md:w-1/2" />
-					<div className="card-body md:w-1/2 gap-4">
+					<Foto src={utama.foto} className="h-52 md:h-full md:w-1/2" />
+					<div className="card-body gap-4 md:w-1/2">
 						<span className="badge rounded-full">
 							{utama.pilihan ? "Artikel Pilihan" : KATEGORI[utama.kategori]}
 						</span>
-						<h2 className="card-title text-2xl">{utama.judul}</h2>
-						<p>{utama.ringkasan}</p>
+						<h2 className="card-title text-2xl line-clamp-2">{utama.judul}</h2>
+						<p className="line-clamp-3 md:line-clamp-2">{utama.ringkasan}</p>
 						<time className="text-sm">{formatTanggal(utama.tanggal)}</time>
 					</div>
 				</Link>
