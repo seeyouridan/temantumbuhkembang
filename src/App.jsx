@@ -9,7 +9,9 @@ import RuangTenang from "@/pages/community/RuangTenang";
 import KutuKertas from "@/pages/community/KutuKertas";
 
 import DetailAktivitas from "@/pages/community/kutukertas-pages/ActivitySection";
-import Artikel from "@/component/layout/section/kutukertas-section/Journal";
+
+import Artikel from "@/pages/community/kutukertas-pages/Journal";
+import JurnalDetail from "@/component/layout/section/journal-section/JournalDetail";
 
 import NotFound from "@/pages/404";
 
@@ -34,8 +36,14 @@ function App() {
 				<Route path="inisiatif/ruang-tenang" element={<RuangTenang />} />
 				<Route path="inisiatif/kutu-kertas" element={<KutuKertas />} />
 
-				<Route path="kutukertas/detail-kegiatan/silent-reading" element={<DetailAktivitas />} />
-				<Route path="kutukertas/artikel" element={<Artikel />} />
+				<Route
+					path="kutukertas/detail-kegiatan/silent-reading"
+					element={<DetailAktivitas />}
+				/>
+
+				{/* journal view */}
+				<Route path="/kutukertas/artikel" element={<Artikel />} />
+				<Route path="/kutukertas/artikel/:slug" element={<JurnalDetail />} />
 
 				{/* 404 */}
 				<Route path="*" element={<NotFound />} />

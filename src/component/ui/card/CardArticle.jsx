@@ -1,7 +1,7 @@
 import { articles } from "@/data/journalData";
+import { Link } from "react-router-dom";
 
 import headingImg from "@/assets/images/stock-img/img8.jpg";
-import { Link } from "react-router-dom";
 
 function CardArticle() {
 	return (
